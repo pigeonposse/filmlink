@@ -45,14 +45,14 @@
 .VPHero.has-image .image { order: -1; margin: 0 auto 8px !important; }
 .VPHero.has-image .main { order: 1; max-width: none !important; width: auto; }
 .VPHero .actions { justify-content: center; padding-top: 24px !important; }
-.VPHero .image-container { width: 420px; height: 380px; max-width: 100%; transform: none !important; margin: 0 auto !important; }
-.VPHero .image-src { max-width: 200px !important; max-height: 200px !important; }
-@media (max-width: 640px) { .VPHero .image-container { height: 300px; } .VPHero .image-bg { width: 300px !important; height: 300px !important; } .VPHero .image-src { max-width: 160px !important; max-height: 160px !important; } }
+.VPHero .image-container { width: 640px; height: 320px; max-width: 100%; transform: none !important; margin: 0 auto !important; }
+.VPHero .image-src { max-width: 480px !important; width: 80%; max-height: none !important; }
+@media (max-width: 640px) { .VPHero .image-container { height: 220px; } .VPHero .image-bg { width: 320px !important; height: 200px !important; } .VPHero .image-src { width: 86%; } }
 
 /* gradient halo behind the icon */
 .VPHero .image-bg {
-	width: 400px !important; height: 400px !important; border-radius: 50%;
-	opacity: .85;
+	width: 560px !important; height: 300px !important; border-radius: 50%;
+	opacity: .8; /* 20% transparent */
 	animation: fl-halo 9s ease-in-out infinite alternate;
 }
 @keyframes fl-halo {

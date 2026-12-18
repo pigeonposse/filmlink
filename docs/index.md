@@ -4,8 +4,8 @@ title: Filmlink
 titleTemplate: The story-to-screen engine
 hero:
   image:
-    src: /logo.png
-    alt: Filmlink
+    src: /logo-name.png
+    alt: Filmlink by PigeonPosse
   actions:
     - theme: brand
       text: Get started
