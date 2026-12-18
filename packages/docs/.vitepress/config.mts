@@ -1,7 +1,10 @@
+import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vitepress'
 import llmstxtPlugin from 'vitepress-plugin-llmstxt'
 
-const VERSION = '1.0.0'
+const VERSION = JSON.parse(
+	readFileSync( new URL( '../../lib/package.json', import.meta.url ), 'utf8' ),
+).version
 const REPO = 'https://github.com/pigeonposse/filmlink'
 const SITE_URL = 'https://filmlink.pigeonposse.com'
 
@@ -84,7 +87,7 @@ export default defineConfig( {
 				ariaLabel: 'Donate',
 			},
 		],
-		editLink : { pattern: `${REPO}/edit/main/docs/:path`, text: 'Edit this page on GitHub' },
+		editLink : { pattern: `${REPO}/edit/main/packages/docs/:path`, text: 'Edit this page on GitHub' },
 		footer   : {
 			message   : 'Released under the <a href="https://github.com/pigeonposse/filmlink/blob/main/LICENSE">MIT License</a>.',
 			copyright : 'Copyright © 2026 <a href="https://pigeonposse.com">PigeonPosse</a>',

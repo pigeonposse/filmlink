@@ -1,0 +1,87 @@
+###############################################################################
+# RELEASE PACKAGES
+###############################################################################
+
+name: 🚀 Release Packages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+env:
+  GITHUB_TOKEN: ${{ github.token }}
+
+###############################################################################
+# JOBS
+###############################################################################
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      #########################################################################
+      # INIT
+      #########################################################################
+
+      - name: ⬇️🛎 Checkout
+        uses: actions/checkout@v6
+      - name: ⬇️🥡 Install pnpm
+        uses: pnpm/action-setup@v6
+      - name: ⬇️🟢 Setup node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24.12.0
+          cache: 'pnpm'
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: 🔍 Audit dependencies before install
+        run: pnpm audit --audit-level=high
+
+      - name: ⬇️📦 Install dependencies
+        run: |
+           export npm_config_build_from_source=false
+           pnpm install --frozen-lockfile --ignore-scripts
+
+      #########################################################################
+      # CHECK & BUILD
+      #########################################################################
+
+      - name: ✅ Run checks
+        run: pnpm check
+
+      - name: 🏗 Build packages
+        run: pnpm build
+
+      #########################################################################
+      # VERSION & PUBLISH
+      #########################################################################
+
+      - name: 📣 Create Release Pull Request or Publish to npm
+        id: changesets
+        uses: changesets/action@v1
+        with:
+          version: pnpm version-packages
+          publish: pnpm release
+          title: "chore(release): version packages"
+          commit: "chore(release): version packages"
+          createGithubReleases: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NPM_CONFIG_PROVENANCE: true
+
+###############################################################################
