@@ -2,7 +2,7 @@
   "name": "filmlink-monorepo",
   "private": true,
   "type": "module",
-  "description": "Filmlink \u2014 the story-to-screen library by PigeonPosse.",
+  "description": "Filmlink — the story-to-screen library by PigeonPosse.",
   "scripts": {
     "build": "pnpm -F filmlink build",
     "docs": "pnpm -F @filmlink/docs dev",
@@ -18,5 +18,8 @@
     "node": ">=20.0.0",
     "pnpm": ">=9.0.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.175.0"
+  }
 }
