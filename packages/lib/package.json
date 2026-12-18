@@ -21,7 +21,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/pigeonposse/filmlink.git",
-    "directory": "lib"
+    "directory": "packages/lib"
   },
   "bugs": {
     "url": "https://github.com/pigeonposse/filmlink/issues"
@@ -73,18 +73,14 @@
     "node": ">=20.0.0"
   },
   "dependencies": {
-    "docx": "^9.5.0",
-    "mammoth": "^1.12.0",
-    "pdf-parse": "^2.4.5",
-    "pdfkit": "^0.18.0",
-    "sharp": "^0.34.5",
+    "docx": "~9.5.0",
+    "mammoth": "~1.12.0",
+    "pdf-parse": "~2.4.5",
+    "pdfkit": "~0.18.0",
+    "sharp": "~0.35.6",
     "pdfjs-dist": "5.4.296"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/pdfkit": "^0.17.6",
-    "tsup": "^8.5.0",
-    "tsx": "^4.19.2",
-    "typescript": "^5"
+    "@types/pdfkit": "~0.17.6"
   }
 }

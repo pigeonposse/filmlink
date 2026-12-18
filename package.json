@@ -1,5 +1,6 @@
 {
   "name": "filmlink-monorepo",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Filmlink — the story-to-screen library by PigeonPosse.",
@@ -11,8 +12,12 @@
     "typecheck": "pnpm -F filmlink typecheck",
     "test": "pnpm -F filmlink test",
     "audit:engine": "pnpm -F filmlink audit:engine",
+    "audit:deps": "pnpm audit --audit-level=high",
     "check": "pnpm typecheck && pnpm test",
-    "dev": "pnpm -F filmlink dev"
+    "dev": "pnpm -F filmlink dev",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "pnpm build && changeset publish"
   },
   "engines": {
     "node": ">=20.0.0",
@@ -20,6 +25,11 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "wrangler": "^4.175.0"
-  }
+    "@changesets/cli": "~3.2.0",
+    "@types/node": "~20",
+    "tsup": "~8.5.0",
+    "tsx": "~4.19.2",
+    "typescript": "~5"
+  },
+  "packageManager": "pnpm@12.30.1"
 }

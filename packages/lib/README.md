@@ -1,6 +1,6 @@
 # Filmlink by *PIGEONPOSSE*
 
-[![HEADER](https://github.com/pigeonposse/filmlink/blob/main/docs/banner.png?raw=true)](https://filmlink.pigeonposse.com)
+[![HEADER](https://github.com/pigeonposse/filmlink/blob/main/packages/docs/banner.png?raw=true)](https://filmlink.pigeonposse.com)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
 [![npm](https://img.shields.io/badge/npm-filmlink%201.0.0-cb3837.svg)](https://www.npmjs.com/package/filmlink)
@@ -158,7 +158,7 @@ pnpm add filmlink
 pnpm install
 pnpm check          # typecheck + smoke tests
 pnpm audit:engine   # 15 document tools, real PDFs, zero model calls
-pnpm build          # bundle lib/ to dist/
+pnpm build          # bundle packages/lib/ to dist/
 pnpm docs           # documentation site on http://localhost:5180
 ```
 

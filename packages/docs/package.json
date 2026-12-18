@@ -9,8 +9,8 @@
     "preview": "vitepress preview"
   },
   "devDependencies": {
-    "vitepress": "^1.6.4",
-    "vitepress-plugin-llmstxt": "^0.5.4",
-    "vue": "^3.5.13"
+    "vitepress": "~1.6.4",
+    "vitepress-plugin-llmstxt": "~0.5.4",
+    "vue": "~3.5.13"
   }
 }

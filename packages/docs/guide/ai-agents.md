@@ -25,7 +25,7 @@ The same knowledge is available as plain text for any agent framework:
 | File | Use |
 | --- | --- |
 | [`skills/filmlink/SKILL.md`](https://github.com/pigeonposse/filmlink/blob/main/skills/filmlink/SKILL.md) | Skill format (frontmatter + instructions) |
-| [`llms.txt`](https://github.com/pigeonposse/filmlink/blob/main/llms.txt) | The [llms.txt](https://llmstxt.org) index of this documentation |
+| [`llms.txt`](https://filmlink.pigeonposse.com/llms.txt) | The [llms.txt](https://llmstxt.org) index of this documentation |
 | [`AGENTS.md`](https://github.com/pigeonposse/filmlink/blob/main/AGENTS.md) | Instructions for coding agents working *on* Filmlink |
 
 Point a system prompt, a Cursor rule, a Copilot instruction file or a custom GPT at `SKILL.md`.

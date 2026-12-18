@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://www.unpkg.com/@pigeonposse/api-2025@latest/dist/schema/config.json
+
+web:
+  filmlink:
+    name: Filmlink
+    desc: >-
+      Story-to-screen engine: analyse, adapt, storyboard, illustrate, voice and
+      deliver any manuscript or screenplay — provider-agnostic, offline-first.
+    homepage: https://filmlink.pigeonposse.com
+    library: https://www.npmjs.com/package/filmlink
+    changelog: https://github.com/pigeonposse/filmlink/blob/main/packages/lib/CHANGELOG.md
+    docs: https://filmlink.pigeonposse.com
+    type:
+      - library
+    license:
+      name: MIT
+      url: https://github.com/pigeonposse/filmlink/blob/main/LICENSE
+    status: active
