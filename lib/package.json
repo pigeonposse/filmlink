@@ -51,7 +51,8 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "dist",
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
     "assets",
     "palette-engine/src",
     "palette-engine/vendor",
