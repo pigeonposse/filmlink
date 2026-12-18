@@ -1,7 +1,9 @@
 import { defineConfig } from 'vitepress'
+import llmstxtPlugin from 'vitepress-plugin-llmstxt'
 
 const VERSION = '1.0.0'
 const REPO = 'https://github.com/pigeonposse/filmlink'
+const SITE_URL = 'https://filmlink.pigeonposse.com'
 
 export default defineConfig( {
 	title       : 'Filmlink',
@@ -9,6 +11,11 @@ export default defineConfig( {
 	description : 'The story-to-screen engine for JavaScript. Read a manuscript, break down a screenplay, board it, light it, voice it and ship it as PDF. Provider-agnostic and offline-first.',
 	lang        : 'en-US',
 	cleanUrls   : true,
+	vite        : {
+		plugins : [
+			llmstxtPlugin( { hostname: SITE_URL } ),
+		],
+	},
 	lastUpdated : true,
 	head        : [
 		[ 'link', { rel: 'icon', type: 'image/png', href: '/logo.png' } ],

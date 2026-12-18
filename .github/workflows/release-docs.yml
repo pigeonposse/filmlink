@@ -1,0 +1,81 @@
+###############################################################################
+# RELEASE DOCS
+###############################################################################
+
+name: 🚀📚 Release Documentation
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'docs/**'
+      - '.github/workflows/release-docs.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GITHUB_TOKEN: ${{ github.token }}
+  DOCS_ID: 'filmlink'
+  DOCS_DIR: 'docs/.vitepress/dist'
+  BUILD_CMD: 'pnpm docs:build'
+
+###############################################################################
+# JOBS
+###############################################################################
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      #########################################################################
+      # INIT
+      #########################################################################
+
+      - name: ⬇️🛑 Cancel Previous Runs
+        uses: styfle/cancel-workflow-action@0.12.1
+      - name: ⬇️🛎 Checkout
+        uses: actions/checkout@v4
+      - name: ⬇️🥡 Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - name: ⬇️🟢 Setup node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: '.node-version'
+          cache: 'pnpm'
+
+      - name: ⬇️📦 Install dependencies
+        run: |
+          export npm_config_build_from_source=false
+          pnpm install --frozen-lockfile --ignore-scripts
+          pnpm i -g wrangler
+
+      #########################################################################
+      # BUILD
+      #########################################################################
+
+      - name: 🏗 Build documentation
+        run: ${{ env.BUILD_CMD }}
+
+      ########################################################################
+      # DEPLOY
+      ########################################################################
+
+      - name: 🌥 Deploy in Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy ${{ env.DOCS_DIR }} --project-name=${{ env.DOCS_ID }}
+          # Optional: Enable this if you want to have GitHub Deployments triggered
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          packageManager: pnpm
+
+###############################################################################
