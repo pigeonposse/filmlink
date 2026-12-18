@@ -1,0 +1,25 @@
+# dependencies
+node_modules
+.pnpm-debug.log*
+
+# builds
+dist
+.next
+out
+build
+docs/.vitepress/cache
+docs/.vitepress/dist
+
+# env & secrets — never commit tokens
+.env*
+*.pem
+
+# misc
+.DS_Store
+coverage
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# local tooling
+.claude/

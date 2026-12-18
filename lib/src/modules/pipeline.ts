@@ -1,0 +1,22 @@
+/** Filmlink · pipeline — generated barrel, do not edit by hand. */
+export { checkpoint, hasCheckpoint, clearCheckpoints } from '../pipeline/checkpoint-store';
+export { generateComic } from '../pipeline/comic-generator';
+export { configStore, storeConfig, getConfig, deleteConfig } from '../pipeline/config-store';
+export type { PrepFile, PrepRecord } from '../pipeline/config-store';
+export { safeShape, materialize } from '../pipeline/generation-phase';
+export { renderPanel, clarityUpscale, briaIncreaseResolution, hdUpscaleFactorFor, upscaleImage, renderIllustration, renderIllustrationSmart, generateCoverImage, renderWithSeedream, renderWithKrea, renderWithFlux2, renderWithRecraftV4, renderWithAnimagineXL, renderWithSeedream45, renderWithIdeogram, renderWithFlux2Flex, renderWithFluxKontext, renderWithProteus, renderWithAnythingV4, renderWithMirageGhibli } from '../pipeline/image-client';
+export type { PanelRenderConfig, IllustrationRenderConfig, SeedreamRenderConfig, Seedream45Size, Seedream45Config } from '../pipeline/image-client';
+export { STALE_AFTER_MS, isJobStale, jobStore, resolveJob, createJob, updateJob, getJob, linkSessionToJob, getJobIdForSession } from '../pipeline/job-store';
+export type { IllustrationRecord, JobDownloads, JobRecord } from '../pipeline/job-store';
+export { selectBestModels, selectBestModel, getAllModels } from '../pipeline/model-router';
+export type { PriceLevel, SpeedTier, ModelSpec, ModelRecommendation } from '../pipeline/model-router';
+export { COLOR_GRADE_PROFILES, autoColorGrade, getColorGradeSuffix, postProcessPanel, upscaleAllForPrint, postProcessAll } from '../pipeline/post-processor';
+export type { PostProcessConfig } from '../pipeline/post-processor';
+export { renderWithRetry, renderAllWithRetry } from '../pipeline/quality-gate';
+export type { QualityResult, RetryConfig } from '../pipeline/quality-gate';
+export { RateLimitManager, getGlobalRateLimitManager, resetGlobalManager, tierToPriority } from '../pipeline/rate-limit-manager';
+export type { RenderPriority, RateLimitConfig, RateLimitMetrics } from '../pipeline/rate-limit-manager';
+export { buildRenderQueue, sortBySegmentIndex, queueSummary } from '../pipeline/render-queue';
+export type { RenderQueueEntry } from '../pipeline/render-queue';
+export { DATA_DIR, dataPath, PDF_DIR } from '../pipeline/storage-paths';
+export { TOOL_ROUTES, routeForTool, internalUrl } from '../pipeline/tool-routes';

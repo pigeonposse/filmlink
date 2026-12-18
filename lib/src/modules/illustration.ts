@@ -1,0 +1,28 @@
+/** Filmlink · illustration — generated barrel, do not edit by hand. */
+export { generateVisualConcept } from '../illustration/concept-generator';
+export type { VisualConcept } from '../illustration/concept-generator';
+export { illustrateNovel, illustrateArticle, illustratePoems } from '../illustration/illustrate-pipeline';
+export type { RefInput, IllustrateOutput } from '../illustration/illustrate-pipeline';
+export { packageNamedIllustrations, assembleIllustrations } from '../illustration/illustration-deliverable';
+export type { ChapterSpan, NamedPackage, DeliverableOutput } from '../illustration/illustration-deliverable';
+export { generateIllustrations } from '../illustration/illustration-generator';
+export { buildIllustrationNegativePrompt, buildIllustrationPrompt } from '../illustration/illustration-prompt-builder';
+export type { IllustrationPromptConfig } from '../illustration/illustration-prompt-builder';
+export type { IllustrationConfig, IllustrationPoint, FinalIllustration, IllustrationJobResult } from '../illustration/illustration-types';
+export { selectKeyMoments } from '../illustration/key-moment-selector';
+export { assembleIllustratedNovel } from '../illustration/novel-pdf-assembler';
+export type { AssemblerOptions } from '../illustration/novel-pdf-assembler';
+export { selectIllustrationPoints, buildSceneBibles, getSceneBibleTelemetry } from '../illustration/scene-bible';
+export type { RawPoint, SceneCharacter, SceneBible, SceneBibleRejection } from '../illustration/scene-bible';
+export { extractSceneFacts, fragmentForChunk } from '../illustration/scene-extraction';
+export type { SceneFactCharacter, SceneFacts } from '../illustration/scene-extraction';
+export { framesForSegment, segmentProse, weighSegment, weighCandidates } from '../illustration/segment-weights';
+export type { RelationshipType, SegmentComponents, SegmentWeight } from '../illustration/segment-weights';
+export { synthesizeSignature } from '../illustration/style-synthesis';
+export type { StyleSignature } from '../illustration/style-synthesis';
+export { fingerprint, validateImageLight, ValidationEngine, CV_ROADMAP } from '../illustration/validate-image';
+export type { ImageFingerprint, LightValidationResult } from '../illustration/validate-image';
+export { createIndex, registerIllustration, referencesForScene, indexSummary } from '../illustration/visual-reference-index';
+export type { VisualEntry, VisualReferenceIndex, CarriedReferences } from '../illustration/visual-reference-index';
+export { pickModelForCanon, generateIllustration, generateIllustrationSet } from '../illustration/world-illustrator';
+export type { AspectRatio, IllustrationBrief, IllustrationResult, IllustrateOptions, IllustrationModel } from '../illustration/world-illustrator';

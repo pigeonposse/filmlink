@@ -1,0 +1,20 @@
+# Filmlink
+
+> Filmlink (npm: filmlink, by PigeonPosse) is a TypeScript story-to-screen library: a deterministic engine that reads novels, screenplays, articles and poems, plus provider-agnostic generative tools for analysis, adaptation, storyboards, illustration, comics, covers, palette books, audiobooks, EPUB, short films and 34 PDF/DOCX generators. Node.js 20+, ESM. Offline with MOCK_AI=1.
+
+## Docs
+
+- [Getting started](https://filmlink.pigeonposse.com/guide/): install, first reading, first document
+- [Providers](https://filmlink.pigeonposse.com/guide/providers): ModelRunner contract, HTTP and mock runners, model roles
+- [Node engine](https://filmlink.pigeonposse.com/guide/engine): zero-model reading and prose metrics
+- [Narrative](https://filmlink.pigeonposse.com/guide/narrative): novel, poetry, proofreading, worlds, sequels
+- [Screen & production](https://filmlink.pigeonposse.com/guide/screen): coverage, adaptation, completion, dossiers, budgets
+- [Storyboard](https://filmlink.pigeonposse.com/guide/storyboard): script to printable boards
+- [Visual](https://filmlink.pigeonposse.com/guide/visual): illustration, comics, covers, concept art, palette books
+- [Audio & video](https://filmlink.pigeonposse.com/guide/audio-video): audiobooks, EPUB, short films
+- [Documents](https://filmlink.pigeonposse.com/guide/documents): PDF and DOCX generators
+- [API reference](https://filmlink.pigeonposse.com/api/): headline functions and 22 namespaces
+
+## Agents
+
+- [Skill](https://github.com/pigeonposse/filmlink/blob/main/skills/filmlink/SKILL.md): how an AI agent should use Filmlink

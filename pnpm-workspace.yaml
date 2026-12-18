@@ -1,0 +1,7 @@
+packages:
+  - lib
+  - docs
+
+allowBuilds:
+  esbuild: true
+  sharp: true

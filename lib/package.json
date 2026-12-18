@@ -1,0 +1,89 @@
+{
+  "name": "filmlink",
+  "version": "1.0.0",
+  "description": "Story-to-screen engine: analyse, adapt, storyboard, illustrate, voice and deliver any manuscript or screenplay \u2014 provider-agnostic, offline-first.",
+  "keywords": [
+    "screenplay",
+    "novel",
+    "storyboard",
+    "film",
+    "comic",
+    "illustration",
+    "audiobook",
+    "pdf",
+    "narrative",
+    "writing",
+    "ai",
+    "llm",
+    "pigeonposse"
+  ],
+  "homepage": "https://filmlink.pigeonposse.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pigeonposse/filmlink.git",
+    "directory": "lib"
+  },
+  "bugs": {
+    "url": "https://github.com/pigeonposse/filmlink/issues"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://pigeonposse.com/?popup=donate"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "PigeonPosse",
+    "email": "dev@pigeonposse.com",
+    "url": "https://pigeonposse.com"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./providers": {
+      "types": "./dist/providers.d.ts",
+      "import": "./dist/providers.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "palette-engine/src",
+    "palette-engine/vendor",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "MOCK_AI=1 tsx --tsconfig tsconfig.json test/smoke.test.ts",
+    "audit:engine": "MOCK_AI=1 tsx --tsconfig tsconfig.json audit/full-audit.ts",
+    "prepublishOnly": "pnpm build",
+    "barrels": "node scripts/gen-barrels.cjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "docx": "^9.5.0",
+    "mammoth": "^1.12.0",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.18.0",
+    "sharp": "^0.34.5",
+    "pdfjs-dist": "5.4.296"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/pdfkit": "^0.17.6",
+    "tsup": "^8.5.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5"
+  }
+}

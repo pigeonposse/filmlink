@@ -1,0 +1,24 @@
+/** Filmlink · comic — generated barrel, do not edit by hand. */
+export { directPage, directSequence, sceneFromSegment } from '../comic/art-director';
+export type { StoryPhase, SceneWeights, PageDirection } from '../comic/art-director';
+export { getCharacterExpression, buildExpressionSuffix, getAllExpressions } from '../comic/character-expression-engine';
+export type { CharacterExpression } from '../comic/character-expression-engine';
+export { CLASSIC_COMIC_REGULAR, CLASSIC_COMIC_BOLD, CLASSIC_COMIC_BOLD_ITALIC, buildSvgFontFace, COMIC_FONT_FAMILY } from '../comic/comic-font-data';
+export { composeComicPdf, previewComposedPage, previewBubbleSheet } from '../comic/comic-page-compositor';
+export type { BubbleKind, TailDir, PanelBubble, ComicPanel, ComposePageOptions } from '../comic/comic-page-compositor';
+export { assembleComicPDF, estimatePageCount, previewComicLayout, previewDirected, previewCreativeLayout } from '../comic/comic-pdf-assembler';
+export type { ComicTier, ComicMetadata, PanelScore } from '../comic/comic-pdf-assembler';
+export { polygonCentroid, creativeLayout, overlayStripLayout, fanLayout, compoundLayout, layoutPage } from '../comic/creative-layout';
+export type { Point, CreativePanelInput, PolySlot, LayoutArchetype, CreativeLayoutOpts } from '../comic/creative-layout';
+export { planNovelComic } from '../comic/novel-comic-planner';
+export type { ComicPageBrief, ComicPlan } from '../comic/novel-comic-planner';
+export { decideOnomatopoeia, buildOnoSvg, buildOnoPromptFragment } from '../comic/onomatopoeia-engine';
+export type { OnoCategory, OnoImportance, OnoVisualStyle, OnoSpec, OnoDecideInput } from '../comic/onomatopoeia-engine';
+export { analyzePanelComposition, analyzeAllPanels, recalibrateZones } from '../comic/panel-composition-analyzer';
+export type { FaceRegion, PanelCompositionAnalysis } from '../comic/panel-composition-analyzer';
+export { inferShotType, inferDialogueType, SpeechBubbleComposer } from '../comic/rule-of-thirds-engine';
+export type { GridZone, ShotType, DialogueType, BubblePositionFull, ZoneWeightMap, PlacedBubble, CompositionInput, ComposedBubble } from '../comic/rule-of-thirds-engine';
+export { splitForComposite, decideBubble, decidePanelBubbles, buildSafeZonePrompt } from '../comic/speech-bubble-engine';
+export type { BubbleType, BubblePosition, BubbleSpec, DecideBubbleInput } from '../comic/speech-bubble-engine';
+export { overlayBubblesOnPanel, overlayAllPanels } from '../comic/speech-bubble-overlay';
+export type { OverlayOptions, PanelOverlayContext } from '../comic/speech-bubble-overlay';

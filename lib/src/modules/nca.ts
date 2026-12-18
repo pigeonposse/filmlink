@@ -1,0 +1,24 @@
+/** Filmlink · nca — generated barrel, do not edit by hand. */
+export { GENERAL_LAYOUTS, SPECIALIZED_LAYOUTS, ALL_LAYOUTS, GENRE_CATEGORY_HINTS, getBestGeneralLayout, getSpecializedLayouts, selectPageLayout, selectHybridLayout } from '../nca/comic-layouts';
+export type { ComicPageLayout, HybridLayoutContext } from '../nca/comic-layouts';
+export { refineLayout } from '../nca/layout-refiner';
+export type { RefinementContext, RefinedLayout } from '../nca/layout-refiner';
+export { ClaudeNovelAdapter } from '../nca/nca-bridge';
+export type { INovelAdapter } from '../nca/nca-bridge';
+export { analyzeNovel } from '../nca/nca-core';
+export { DEFAULT_NCA_POLICY, GENRE_POLICIES, buildPolicy } from '../nca/nca-policy';
+export { NCA_SCHEMA_VERSION, NCA_PHASES } from '../nca/nca-types';
+export type { NarrativePhase, ParsedSegment, SegmentScores, PanelLayout, LayoutDecision, NCAAnalysis, NCAPolicy, CharacterEntry, CharacterDescriptions, ProjectConfig, JobStatus, JobState } from '../nca/nca-types';
+export { isSeriousComicTone, buildDynamicNegativePrompt } from '../nca/negative-prompts';
+export { buildPageCards } from '../nca/page-breakdown-engine';
+export type { PanelType, PanelSpec, PageCard, BreakdownInput } from '../nca/page-breakdown-engine';
+export { getPhaseIndex, phaseLabel, calculateCompositeScore, decidePageLayout, decideAllPageLayouts } from '../nca/page-decision-engine';
+export type { NarrativePhaseLabel, PageWeights, LayoutCandidate, PageLayoutDecision } from '../nca/page-decision-engine';
+export { resolveGenrePreset, buildStyleBible, getPhaseModifier } from '../nca/style-bible';
+export type { StyleBible } from '../nca/style-bible';
+export { StoryMemory } from '../nca/memory/story-memory';
+export type { CharacterStatus, CharacterState, StoryEvent, MemorySnapshot } from '../nca/memory/story-memory';
+export { buildMultiStagePrompt, buildMultiStagePromptDebug } from '../nca/prompt-engine/index';
+export type { MultiStagePromptConfig } from '../nca/prompt-engine/index';
+export { GENRE_PHASE_TEMPLATES, getTemplate } from '../nca/prompt-engine/templates';
+export type { PromptTemplate } from '../nca/prompt-engine/templates';

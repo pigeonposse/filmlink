@@ -1,0 +1,6566 @@
+{
+ "version": 2,
+ "last_updated": "2026-10-24",
+ "layers": {
+  "editorial": "mechanics, weights, devices, pitfalls, universe: written by hand",
+  "measured": "profile numbers: measured by the engine on public-domain texts in fixed 5,000-word windows",
+  "proxy": "estimated from measured analogues: low confidence, marked"
+ },
+ "metrics": [
+  "avgSentenceWords",
+  "longSentencePct",
+  "shortSentencePct",
+  "sentenceSpread",
+  "dialogueShare",
+  "adverbPer1000",
+  "passivePer1000",
+  "lexicalDiversityPct",
+  "firstPersonShare",
+  "sensoryPer1000",
+  "abstractPer1000",
+  "avgParagraphWords",
+  "shortParagraphPct",
+  "paragraphSpread"
+ ],
+ "genres": [
+  {
+   "id": "gothic_horror",
+   "name": {
+    "es": "Horror gótico",
+    "en": "Gothic horror"
+   },
+   "aliases": [
+    "gótico",
+    "gotico",
+    "gothic",
+    "terror gótico",
+    "horror gótico",
+    "terror clásico",
+    "poe"
+   ],
+   "authors": [
+    "poe",
+    "shelley",
+    "stoker",
+    "stevenson",
+    "emilybronte",
+    "james",
+    "wilde",
+    "jackson"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "place_as_character",
+      "name": {
+       "es": "El lugar como personaje",
+       "en": "Place as character"
+      },
+      "what": "La casa, la ruina o el paisaje piensa, pesa y acecha: se describe con la causa del malestar, no solo con su aspecto.",
+      "weight": 0.9
+     },
+     {
+      "id": "dread_by_accumulation",
+      "name": {
+       "es": "Pavor por acumulación",
+       "en": "Dread by accumulation"
+      },
+      "what": "El miedo crece por detalles pequeños y repetidos con variación, no por un susto: cada escena añade una pieza.",
+      "weight": 0.85
+     },
+     {
+      "id": "unreliable_witness",
+      "name": {
+       "es": "Testigo poco fiable",
+       "en": "Unreliable witness"
+      },
+      "what": "El narrador o el protagonista duda de lo que ve; el lector no sabe si es locura o hecho.",
+      "weight": 0.7
+     },
+     {
+      "id": "inherited_secret",
+      "name": {
+       "es": "Secreto heredado",
+       "en": "Inherited secret"
+      },
+      "what": "El pasado de una casa o una familia empuja el presente: cartas, retratos, una deuda antigua.",
+      "weight": 0.7
+     },
+     {
+      "id": "single_effect",
+      "name": {
+       "es": "Efecto único",
+       "en": "Single effect"
+      },
+      "what": "Cada escena y cada frase sirven a una sola impresión final; lo que no suma se corta.",
+      "weight": 0.6
+     },
+     {
+      "id": "restrained_archaism",
+      "name": {
+       "es": "Arcaísmo contenido",
+       "en": "Restrained archaism"
+      },
+      "what": "Un registro solemne, con vocabulario antiguo escaso y exacto; el exceso de palabras raras rompe el hechizo.",
+      "weight": 0.5
+     }
+    ],
+    "universe": [
+     "casa en ruinas",
+     "retrato que cambia",
+     "carta o diario",
+     "tormenta",
+     "cripta o sótano",
+     "herencia o maldición",
+     "espejo",
+     "enfermedad",
+     "niebla",
+     "campanas",
+     "sombra en la ventana",
+     "biblioteca cerrada"
+    ],
+    "pitfalls": [
+     "tópicos de adjetivos oscuros apilados",
+     "cierre de cada capítulo con un presagio",
+     "describir la emoción en vez de causarla"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 19.682,
+      "min": 11.049,
+      "max": 26.486,
+      "sd": 2.951
+     },
+     "longSentencePct": {
+      "mean": 18.875,
+      "min": 3.296,
+      "max": 31.54,
+      "sd": 5.947
+     },
+     "shortSentencePct": {
+      "mean": 17.614,
+      "min": 5.012,
+      "max": 33.123,
+      "sd": 4.441
+     },
+     "sentenceSpread": {
+      "mean": 15.925,
+      "min": 9.557,
+      "max": 21.745,
+      "sd": 2.503
+     },
+     "dialogueShare": {
+      "mean": 0.132,
+      "min": 0.016,
+      "max": 0.273,
+      "sd": 0.061
+     },
+     "adverbPer1000": {
+      "mean": 13.368,
+      "min": 9.062,
+      "max": 18.346,
+      "sd": 2.257
+     },
+     "passivePer1000": {
+      "mean": 7.488,
+      "min": 3.665,
+      "max": 14.924,
+      "sd": 1.879
+     },
+     "lexicalDiversityPct": {
+      "mean": 27.761,
+      "min": 23.716,
+      "max": 31.956,
+      "sd": 2.089
+     },
+     "firstPersonShare": {
+      "mean": 0.554,
+      "min": 0.293,
+      "max": 0.764,
+      "sd": 0.13
+     },
+     "sensoryPer1000": {
+      "mean": 13.634,
+      "min": 9.105,
+      "max": 19.513,
+      "sd": 3.636
+     },
+     "abstractPer1000": {
+      "mean": 18.436,
+      "min": 7.422,
+      "max": 30.457,
+      "sd": 3.649
+     },
+     "avgParagraphWords": {
+      "mean": 76.186,
+      "min": 51.8,
+      "max": 109.3,
+      "sd": 21.485
+     },
+     "shortParagraphPct": {
+      "mean": 27.686,
+      "min": 11.2,
+      "max": 50.6,
+      "sd": 11.727
+     },
+     "paragraphSpread": {
+      "mean": 88.729,
+      "min": 64.7,
+      "max": 124.6,
+      "sd": 18.855
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 2.951,
+     "longSentencePct": 5.947,
+     "shortSentencePct": 4.441,
+     "sentenceSpread": 2.503,
+     "dialogueShare": 0.061,
+     "adverbPer1000": 2.257,
+     "passivePer1000": 1.879,
+     "lexicalDiversityPct": 2.089,
+     "firstPersonShare": 0.13,
+     "sensoryPer1000": 3.636,
+     "abstractPer1000": 3.649
+    },
+    "confidence": "high",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 7,
+     "sampleWords": 280000,
+     "windows": 56,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Edgar Allan Poe",
+      "title": "Works vol. 1 (tales)",
+      "year": "1840s",
+      "language": "en",
+      "gutenberg": 2147,
+      "wordsInWork": 90359
+     },
+     {
+      "author": "Edgar Allan Poe",
+      "title": "Works vol. 2 (tales)",
+      "year": "1840s",
+      "language": "en",
+      "gutenberg": 2148,
+      "wordsInWork": 95043
+     },
+     {
+      "author": "Mary Shelley",
+      "title": "Frankenstein",
+      "year": "1818",
+      "language": "en",
+      "gutenberg": 84,
+      "wordsInWork": 75042
+     },
+     {
+      "author": "Bram Stoker",
+      "title": "Dracula",
+      "year": "1897",
+      "language": "en",
+      "gutenberg": 345,
+      "wordsInWork": 161321
+     },
+     {
+      "author": "Emily Brontë",
+      "title": "Wuthering Heights",
+      "year": "1847",
+      "language": "en",
+      "gutenberg": 768,
+      "wordsInWork": 115945
+     },
+     {
+      "author": "Henry James",
+      "title": "The Turn of the Screw",
+      "year": "1898",
+      "language": "en",
+      "gutenberg": 209,
+      "wordsInWork": 42277
+     },
+     {
+      "author": "Oscar Wilde",
+      "title": "The Picture of Dorian Gray",
+      "year": "1890",
+      "language": "en",
+      "gutenberg": 174,
+      "wordsInWork": 78979
+     }
+    ]
+   }
+  },
+  {
+   "id": "cosmic_horror",
+   "name": {
+    "es": "Horror cósmico",
+    "en": "Cosmic horror"
+   },
+   "aliases": [
+    "cósmico",
+    "cosmico",
+    "lovecraft",
+    "weird fiction",
+    "horror cósmico",
+    "lovecraftiano"
+   ],
+   "authors": [
+    "lovecraft",
+    "hodgson",
+    "poe"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "indifferent_cosmos",
+      "name": {
+       "es": "Cosmos indiferente",
+       "en": "Indifferent cosmos"
+      },
+      "what": "Lo terrible no odia ni quiere nada: es enorme e indiferente, y eso es lo que aplasta al personaje.",
+      "weight": 0.9
+     },
+     {
+      "id": "gradual_revelation",
+      "name": {
+       "es": "Revelación gradual",
+       "en": "Gradual revelation"
+      },
+      "what": "Se junta un rompecabezas de documentos y testimonios; la verdad llega por fragmentos y casi nunca se muestra entera.",
+      "weight": 0.85
+     },
+     {
+      "id": "scholar_narrator",
+      "name": {
+       "es": "Narrador erudito",
+       "en": "Scholar narrator"
+      },
+      "what": "Un hombre racional, documentado, que cuenta tarde y por escrito, y cuyo método se rompe.",
+      "weight": 0.7
+     },
+     {
+      "id": "the_unnameable",
+      "name": {
+       "es": "Lo indescriptible",
+       "en": "The unnameable"
+      },
+      "what": "La palabra falla: la descripción se niega con precisión (colores que no existen, geometrías imposibles).",
+      "weight": 0.7
+     },
+     {
+      "id": "forbidden_knowledge",
+      "name": {
+       "es": "Saber prohibido",
+       "en": "Forbidden knowledge"
+      },
+      "what": "Saber es el castigo: cada dato sube el coste.",
+      "weight": 0.65
+     },
+     {
+      "id": "deep_time",
+      "name": {
+       "es": "Tiempo profundo",
+       "en": "Deep time"
+      },
+      "what": "Lo humano es un instante en una escala de eones; los restos antiguos lo demuestran.",
+      "weight": 0.55
+     }
+    ],
+    "universe": [
+     "libro prohibido",
+     "isla o ciudad sumergida",
+     "culto antiguo",
+     "ruina ciclópea",
+     "sueños compartidos",
+     "expedición científica",
+     "geometría imposible",
+     "manuscrito hallado"
+    ],
+    "pitfalls": [
+     "adjetivos de horror en cadena sin objeto concreto",
+     "explicar el monstruo",
+     "monstruo que habla y razona como un villano"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 23.316,
+      "min": 16.524,
+      "max": 27.8,
+      "sd": 2.548
+     },
+     "longSentencePct": {
+      "mean": 24.772,
+      "min": 9.353,
+      "max": 35.75,
+      "sd": 5.807
+     },
+     "shortSentencePct": {
+      "mean": 8.041,
+      "min": 2.925,
+      "max": 14.381,
+      "sd": 3.079
+     },
+     "sentenceSpread": {
+      "mean": 15.659,
+      "min": 10.041,
+      "max": 21.745,
+      "sd": 2.061
+     },
+     "dialogueShare": {
+      "mean": 0.028,
+      "min": 0.005,
+      "max": 0.064,
+      "sd": 0.029
+     },
+     "adverbPer1000": {
+      "mean": 18.388,
+      "min": 14.903,
+      "max": 23.317,
+      "sd": 2.382
+     },
+     "passivePer1000": {
+      "mean": 8.65,
+      "min": 5.262,
+      "max": 14.924,
+      "sd": 1.961
+     },
+     "lexicalDiversityPct": {
+      "mean": 29.966,
+      "min": 25.274,
+      "max": 35.725,
+      "sd": 1.941
+     },
+     "firstPersonShare": {
+      "mean": 0.597,
+      "min": 0.353,
+      "max": 0.874,
+      "sd": 0.134
+     },
+     "sensoryPer1000": {
+      "mean": 15.778,
+      "min": 9.105,
+      "max": 27.63,
+      "sd": 4.303
+     },
+     "abstractPer1000": {
+      "mean": 21.006,
+      "min": 10.931,
+      "max": 30.457,
+      "sd": 4.727
+     },
+     "avgParagraphWords": {
+      "mean": 90.675,
+      "min": 63.9,
+      "max": 109.3,
+      "sd": 16.574
+     },
+     "shortParagraphPct": {
+      "mean": 18.4,
+      "min": 13.4,
+      "max": 22.4,
+      "sd": 3.547
+     },
+     "paragraphSpread": {
+      "mean": 82.8,
+      "min": 43.9,
+      "max": 124.6,
+      "sd": 29.936
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 2.548,
+     "longSentencePct": 5.807,
+     "shortSentencePct": 3.079,
+     "sentenceSpread": 2.061,
+     "dialogueShare": 0.029,
+     "adverbPer1000": 2.382,
+     "passivePer1000": 1.961,
+     "lexicalDiversityPct": 1.941,
+     "firstPersonShare": 0.134,
+     "sensoryPer1000": 4.303,
+     "abstractPer1000": 4.727
+    },
+    "confidence": "high",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 4,
+     "sampleWords": 130000,
+     "windows": 26,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "H. P. Lovecraft",
+      "title": "The Call of Cthulhu",
+      "year": "1928",
+      "language": "en",
+      "gutenberg": 68283,
+      "wordsInWork": 11968
+     },
+     {
+      "author": "William Hope Hodgson",
+      "title": "The House on the Borderland",
+      "year": "1908",
+      "language": "en",
+      "gutenberg": 10002,
+      "wordsInWork": 50928
+     },
+     {
+      "author": "Edgar Allan Poe",
+      "title": "Works vol. 1 (tales)",
+      "year": "1840s",
+      "language": "en",
+      "gutenberg": 2147,
+      "wordsInWork": 90359
+     },
+     {
+      "author": "Edgar Allan Poe",
+      "title": "Works vol. 2 (tales)",
+      "year": "1840s",
+      "language": "en",
+      "gutenberg": 2148,
+      "wordsInWork": 95043
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychological_horror",
+   "name": {
+    "es": "Horror psicológico",
+    "en": "Psychological horror"
+   },
+   "aliases": [
+    "psicológico",
+    "psicologico",
+    "locura",
+    "obsesión",
+    "obsesion",
+    "narrador obsesivo"
+   ],
+   "authors": [
+    "poe",
+    "james",
+    "kafka",
+    "jackson"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "obsessive_voice",
+      "name": {
+       "es": "Voz obsesiva",
+       "en": "Obsessive voice"
+      },
+      "what": "Primera persona que justifica, insiste, repite con intención y se delata sola.",
+      "weight": 0.9
+     },
+     {
+      "id": "ambiguity",
+      "name": {
+       "es": "Ambigüedad sostenida",
+       "en": "Sustained ambiguity"
+      },
+      "what": "Hasta el final cabe la explicación racional y la sobrenatural.",
+      "weight": 0.8
+     },
+     {
+      "id": "perception_slip",
+      "name": {
+       "es": "Percepción que se desliza",
+       "en": "Perception slip"
+      },
+      "what": "Lo cotidiano se vuelve extraño por un cambio mínimo de detalle o de tiempo verbal.",
+      "weight": 0.7
+     },
+     {
+      "id": "confession_frame",
+      "name": {
+       "es": "Marco de confesión",
+       "en": "Confession frame"
+      },
+      "what": "Se escribe ante un tribunal, un médico o un lector imaginado; el marco da urgencia.",
+      "weight": 0.6
+     },
+     {
+      "id": "guilt_object",
+      "name": {
+       "es": "Objeto de culpa",
+       "en": "Guilt object"
+      },
+      "what": "Un objeto concentra la culpa (el corazón, el cuadro, el espejo) y vuelve.",
+      "weight": 0.55
+     }
+    ],
+    "universe": [
+     "latido o reloj",
+     "habitación cerrada",
+     "ojo",
+     "espejo",
+     "carta no enviada",
+     "habitación vecina"
+    ],
+    "pitfalls": [
+     "explicar la locura con un diagnóstico",
+     "remate de giro tramposo"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 23.778,
+      "min": 16.424,
+      "max": 31.894,
+      "sd": 4.02
+     },
+     "longSentencePct": {
+      "mean": 27.766,
+      "min": 16.951,
+      "max": 44.464,
+      "sd": 8.903
+     },
+     "shortSentencePct": {
+      "mean": 13.456,
+      "min": 5.012,
+      "max": 33.123,
+      "sd": 4.494
+     },
+     "sentenceSpread": {
+      "mean": 18.413,
+      "min": 15.349,
+      "max": 22.069,
+      "sd": 2.998
+     },
+     "dialogueShare": {
+      "mean": 0.08,
+      "min": 0.016,
+      "max": 0.214,
+      "sd": 0.043
+     },
+     "adverbPer1000": {
+      "mean": 16.847,
+      "min": 14.395,
+      "max": 20.409,
+      "sd": 2.062
+     },
+     "passivePer1000": {
+      "mean": 8.059,
+      "min": 3.665,
+      "max": 14.924,
+      "sd": 1.938
+     },
+     "lexicalDiversityPct": {
+      "mean": 26.616,
+      "min": 22.023,
+      "max": 31.956,
+      "sd": 1.768
+     },
+     "firstPersonShare": {
+      "mean": 0.461,
+      "min": 0.029,
+      "max": 0.734,
+      "sd": 0.139
+     },
+     "sensoryPer1000": {
+      "mean": 11.897,
+      "min": 9.105,
+      "max": 19.345,
+      "sd": 3.196
+     },
+     "abstractPer1000": {
+      "mean": 20.003,
+      "min": 8.964,
+      "max": 30.457,
+      "sd": 3.686
+     },
+     "avgParagraphWords": {
+      "mean": 118.6,
+      "min": 51.9,
+      "max": 219.4,
+      "sd": 61.869
+     },
+     "shortParagraphPct": {
+      "mean": 24.5,
+      "min": 4,
+      "max": 50.6,
+      "sd": 16.719
+     },
+     "paragraphSpread": {
+      "mean": 119.925,
+      "min": 94,
+      "max": 166.6,
+      "sd": 29.66
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 4.02,
+     "longSentencePct": 8.903,
+     "shortSentencePct": 4.494,
+     "sentenceSpread": 2.998,
+     "dialogueShare": 0.043,
+     "adverbPer1000": 2.062,
+     "passivePer1000": 1.938,
+     "lexicalDiversityPct": 1.768,
+     "firstPersonShare": 0.139,
+     "sensoryPer1000": 3.196,
+     "abstractPer1000": 3.686
+    },
+    "confidence": "high",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 4,
+     "sampleWords": 140000,
+     "windows": 28,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Edgar Allan Poe",
+      "title": "Works vol. 1 (tales)",
+      "year": "1840s",
+      "language": "en",
+      "gutenberg": 2147,
+      "wordsInWork": 90359
+     },
+     {
+      "author": "Edgar Allan Poe",
+      "title": "Works vol. 2 (tales)",
+      "year": "1840s",
+      "language": "en",
+      "gutenberg": 2148,
+      "wordsInWork": 95043
+     },
+     {
+      "author": "Henry James",
+      "title": "The Turn of the Screw",
+      "year": "1898",
+      "language": "en",
+      "gutenberg": 209,
+      "wordsInWork": 42277
+     },
+     {
+      "author": "Franz Kafka",
+      "title": "Metamorphosis",
+      "year": "1915",
+      "language": "en",
+      "gutenberg": 5200,
+      "wordsInWork": 21935
+     }
+    ]
+   }
+  },
+  {
+   "id": "mystery",
+   "name": {
+    "es": "Misterio y detectives",
+    "en": "Mystery & detective"
+   },
+   "aliases": [
+    "misterio",
+    "detective",
+    "policíaco",
+    "policiaco",
+    "novela negra",
+    "crimen",
+    "whodunit"
+   ],
+   "authors": [
+    "doyle"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "fair_clues",
+      "name": {
+       "es": "Pistas limpias",
+       "en": "Fair clues"
+      },
+      "what": "Todo lo que resuelve el caso está a la vista del lector antes del final, escondido en lo trivial.",
+      "weight": 0.9
+     },
+     {
+      "id": "observer_narrator",
+      "name": {
+       "es": "Narrador testigo",
+       "en": "Observer narrator"
+      },
+      "what": "Un compañero narra y se asombra; el genio queda a distancia y se explica tarde.",
+      "weight": 0.6
+     },
+     {
+      "id": "closed_circle",
+      "name": {
+       "es": "Círculo cerrado",
+       "en": "Closed circle"
+      },
+      "what": "Pocos sospechosos con móvil y coartada verosímiles.",
+      "weight": 0.65
+     },
+     {
+      "id": "deduction_scene",
+      "name": {
+       "es": "Escena de deducción",
+       "en": "Deduction scene"
+      },
+      "what": "La explicación es un acto dramático con público y con riesgo.",
+      "weight": 0.7
+     },
+     {
+      "id": "red_herring",
+      "name": {
+       "es": "Pista falsa",
+       "en": "Red herring"
+      },
+      "what": "Una línea plausible y falsa sostiene la tensión y se desmonta con elegancia.",
+      "weight": 0.65
+     }
+    ],
+    "universe": [
+     "carta anónima",
+     "coartada",
+     "arma",
+     "testamento",
+     "habitación cerrada",
+     "huella",
+     "sirviente que sabe"
+    ],
+    "pitfalls": [
+     "solución que depende de un dato oculto al lector",
+     "confesión sin deducción"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 15.744,
+      "min": 14.56,
+      "max": 17.738,
+      "sd": 1.94
+     },
+     "longSentencePct": {
+      "mean": 11.1,
+      "min": 8.956,
+      "max": 14.585,
+      "sd": 4.03
+     },
+     "shortSentencePct": {
+      "mean": 23.225,
+      "min": 16.352,
+      "max": 29.29,
+      "sd": 5.688
+     },
+     "sentenceSpread": {
+      "mean": 14.156,
+      "min": 12.701,
+      "max": 16.053,
+      "sd": 2.04
+     },
+     "dialogueShare": {
+      "mean": 0.288,
+      "min": 0.23,
+      "max": 0.39,
+      "sd": 0.11
+     },
+     "adverbPer1000": {
+      "mean": 10.282,
+      "min": 9.222,
+      "max": 11.396,
+      "sd": 1.437
+     },
+     "passivePer1000": {
+      "mean": 7.2,
+      "min": 5.341,
+      "max": 8.946,
+      "sd": 2.005
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.6,
+      "min": 24.817,
+      "max": 26.433,
+      "sd": 1.397
+     },
+     "firstPersonShare": {
+      "mean": 0.534,
+      "min": 0.457,
+      "max": 0.601,
+      "sd": 0.119
+     },
+     "sensoryPer1000": {
+      "mean": 14.15,
+      "min": 12.149,
+      "max": 16.989,
+      "sd": 3.99
+     },
+     "abstractPer1000": {
+      "mean": 11.344,
+      "min": 9.156,
+      "max": 13.764,
+      "sd": 1.871
+     },
+     "avgParagraphWords": {
+      "mean": 40.3,
+      "min": 39.6,
+      "max": 41,
+      "sd": 0.7
+     },
+     "shortParagraphPct": {
+      "mean": 43.9,
+      "min": 43.4,
+      "max": 44.4,
+      "sd": 0.5
+     },
+     "paragraphSpread": {
+      "mean": 54.35,
+      "min": 54,
+      "max": 54.7,
+      "sd": 0.35
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 1.94,
+     "longSentencePct": 4.03,
+     "shortSentencePct": 5.688,
+     "sentenceSpread": 2.04,
+     "dialogueShare": 0.11,
+     "adverbPer1000": 1.437,
+     "passivePer1000": 2.005,
+     "lexicalDiversityPct": 1.397,
+     "firstPersonShare": 0.119,
+     "sensoryPer1000": 3.99,
+     "abstractPer1000": 1.871
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 2,
+     "sampleWords": 80000,
+     "windows": 16,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Arthur Conan Doyle",
+      "title": "The Adventures of Sherlock Holmes",
+      "year": "1892",
+      "language": "en",
+      "gutenberg": 1661,
+      "wordsInWork": 104506
+     },
+     {
+      "author": "Arthur Conan Doyle",
+      "title": "The Hound of the Baskervilles",
+      "year": "1902",
+      "language": "en",
+      "gutenberg": 2852,
+      "wordsInWork": 59260
+     }
+    ]
+   }
+  },
+  {
+   "id": "romance_drama",
+   "name": {
+    "es": "Drama de costumbres y romance",
+    "en": "Drama of manners & romance"
+   },
+   "aliases": [
+    "romance",
+    "amor",
+    "costumbres",
+    "drama",
+    "novela sentimental",
+    "realismo social"
+   ],
+   "authors": [
+    "austen",
+    "charlottebronte",
+    "dickens",
+    "emilybronte"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "social_pressure",
+      "name": {
+       "es": "Presión social",
+       "en": "Social pressure"
+      },
+      "what": "La clase, el dinero y la reputación cierran los caminos del deseo.",
+      "weight": 0.85
+     },
+     {
+      "id": "dialogue_as_duel",
+      "name": {
+       "es": "Diálogo como duelo",
+       "en": "Dialogue as duel"
+      },
+      "what": "Cada conversación es un combate de ingenio donde se revela el carácter.",
+      "weight": 0.8
+     },
+     {
+      "id": "misread_signs",
+      "name": {
+       "es": "Signos mal leídos",
+       "en": "Misread signs"
+      },
+      "what": "Los personajes se equivocan sobre los demás y sobre sí mismos; la historia corrige.",
+      "weight": 0.75
+     },
+     {
+      "id": "free_indirect",
+      "name": {
+       "es": "Estilo indirecto libre",
+       "en": "Free indirect style"
+      },
+      "what": "El narrador se desliza dentro de la conciencia del personaje sin avisar.",
+      "weight": 0.55
+     },
+     {
+      "id": "earned_union",
+      "name": {
+       "es": "Final ganado",
+       "en": "Earned resolution"
+      },
+      "what": "El desenlace es la consecuencia de haber cambiado, no un premio.",
+      "weight": 0.6
+     }
+    ],
+    "universe": [
+     "baile",
+     "carta",
+     "herencia",
+     "finca o casa señorial",
+     "visita",
+     "paseo",
+     "matrimonio concertado"
+    ],
+    "pitfalls": [
+     "sentimentalismo explicado",
+     "coincidencias que resuelven el conflicto"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 17.625,
+      "min": 16.198,
+      "max": 20.279,
+      "sd": 1.844
+     },
+     "longSentencePct": {
+      "mean": 15.703,
+      "min": 12.716,
+      "max": 22.113,
+      "sd": 4.298
+     },
+     "shortSentencePct": {
+      "mean": 23.404,
+      "min": 19.853,
+      "max": 27.845,
+      "sd": 3.169
+     },
+     "sentenceSpread": {
+      "mean": 17.675,
+      "min": 15.552,
+      "max": 21.114,
+      "sd": 2.012
+     },
+     "dialogueShare": {
+      "mean": 0.242,
+      "min": 0.185,
+      "max": 0.325,
+      "sd": 0.085
+     },
+     "adverbPer1000": {
+      "mean": 11.875,
+      "min": 8.881,
+      "max": 14.896,
+      "sd": 2.088
+     },
+     "passivePer1000": {
+      "mean": 7.116,
+      "min": 4.791,
+      "max": 11.165,
+      "sd": 1.464
+     },
+     "lexicalDiversityPct": {
+      "mean": 27.497,
+      "min": 24.413,
+      "max": 31.825,
+      "sd": 1.384
+     },
+     "firstPersonShare": {
+      "mean": 0.535,
+      "min": 0.307,
+      "max": 0.718,
+      "sd": 0.078
+     },
+     "sensoryPer1000": {
+      "mean": 12.316,
+      "min": 4.818,
+      "max": 18.645,
+      "sd": 2.721
+     },
+     "abstractPer1000": {
+      "mean": 16.035,
+      "min": 10.873,
+      "max": 23.489,
+      "sd": 2.7
+     },
+     "avgParagraphWords": {
+      "mean": 50.4,
+      "min": 45.1,
+      "max": 58.6,
+      "sd": 5.157
+     },
+     "shortParagraphPct": {
+      "mean": 31.5,
+      "min": 22.1,
+      "max": 36.9,
+      "sd": 5.602
+     },
+     "paragraphSpread": {
+      "mean": 64.25,
+      "min": 51.7,
+      "max": 85.4,
+      "sd": 13.105
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 1.844,
+     "longSentencePct": 4.298,
+     "shortSentencePct": 3.169,
+     "sentenceSpread": 2.012,
+     "dialogueShare": 0.085,
+     "adverbPer1000": 2.088,
+     "passivePer1000": 1.464,
+     "lexicalDiversityPct": 1.384,
+     "firstPersonShare": 0.078,
+     "sensoryPer1000": 2.721,
+     "abstractPer1000": 2.7
+    },
+    "confidence": "high",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 4,
+     "sampleWords": 160000,
+     "windows": 32,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Jane Austen",
+      "title": "Pride and Prejudice",
+      "year": "1813",
+      "language": "en",
+      "gutenberg": 1342,
+      "wordsInWork": 127360
+     },
+     {
+      "author": "Charlotte Brontë",
+      "title": "Jane Eyre",
+      "year": "1847",
+      "language": "en",
+      "gutenberg": 1260,
+      "wordsInWork": 185390
+     },
+     {
+      "author": "Charles Dickens",
+      "title": "Great Expectations",
+      "year": "1861",
+      "language": "en",
+      "gutenberg": 1400,
+      "wordsInWork": 184478
+     },
+     {
+      "author": "Emily Brontë",
+      "title": "Wuthering Heights",
+      "year": "1847",
+      "language": "en",
+      "gutenberg": 768,
+      "wordsInWork": 115945
+     }
+    ]
+   }
+  },
+  {
+   "id": "historical",
+   "name": {
+    "es": "Novela histórica",
+    "en": "Historical fiction"
+   },
+   "aliases": [
+    "histórica",
+    "historica",
+    "historical",
+    "época",
+    "epoca"
+   ],
+   "authors": [
+    "cervantes",
+    "dickens"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "lived_detail",
+      "name": {
+       "es": "Detalle vivido",
+       "en": "Lived detail"
+      },
+      "what": "La época se siente en lo cotidiano (comida, ropa, oficio, miedo), no en el resumen de hechos.",
+      "weight": 0.9
+     },
+     {
+      "id": "private_in_public",
+      "name": {
+       "es": "Lo privado dentro de lo público",
+       "en": "Private within public"
+      },
+      "what": "Un acontecimiento histórico se vive desde una cocina, un taller o una cama.",
+      "weight": 0.85
+     },
+     {
+      "id": "anachronism_guard",
+      "name": {
+       "es": "Guardia contra el anacronismo",
+       "en": "Anachronism guard"
+      },
+      "what": "Léxico, ideas y actitudes ajustados a la época.",
+      "weight": 0.6
+     },
+     {
+      "id": "real_and_invented",
+      "name": {
+       "es": "Real e inventado",
+       "en": "Real and invented"
+      },
+      "what": "Personajes reales y ficticios se cruzan sin que los hechos conocidos se traicionen.",
+      "weight": 0.65
+     }
+    ],
+    "universe": [
+     "taller",
+     "carta",
+     "campamento",
+     "corte",
+     "mercado",
+     "retrato",
+     "guerra vista desde abajo",
+     "documento hallado"
+    ],
+    "pitfalls": [
+     "conferencia en vez de escena",
+     "nombres y fechas encadenados como un manual",
+     "el narrador explica lo que el personaje ya sabe"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 29.95,
+      "min": 17.356,
+      "max": 44.911,
+      "sd": 3.305
+     },
+     "longSentencePct": {
+      "mean": 35.763,
+      "min": 15.391,
+      "max": 59.445,
+      "sd": 5.354
+     },
+     "shortSentencePct": {
+      "mean": 17.425,
+      "min": 6.072,
+      "max": 27.845,
+      "sd": 3.699
+     },
+     "sentenceSpread": {
+      "mean": 25.381,
+      "min": 17.788,
+      "max": 34.729,
+      "sd": 2.605
+     },
+     "dialogueShare": {
+      "mean": 0.113,
+      "min": -0.0,
+      "max": 0.247,
+      "sd": 0.031
+     },
+     "adverbPer1000": {
+      "mean": 6.344,
+      "min": 1.948,
+      "max": 11.495,
+      "sd": 1.859
+     },
+     "passivePer1000": {
+      "mean": 4.019,
+      "min": 2.013,
+      "max": 6.535,
+      "sd": 1.234
+     },
+     "lexicalDiversityPct": {
+      "mean": 27.019,
+      "min": 24.46,
+      "max": 29.582,
+      "sd": 1.284
+     },
+     "firstPersonShare": {
+      "mean": 0.58,
+      "min": 0.451,
+      "max": 0.669,
+      "sd": 0.101
+     },
+     "sensoryPer1000": {
+      "mean": 9.181,
+      "min": 3.937,
+      "max": 15.249,
+      "sd": 2.175
+     },
+     "abstractPer1000": {
+      "mean": 10.738,
+      "min": 8.002,
+      "max": 12.853,
+      "sd": 2.601
+     },
+     "avgParagraphWords": {
+      "mean": 59.8,
+      "min": 47.1,
+      "max": 72.5,
+      "sd": 12.7
+     },
+     "shortParagraphPct": {
+      "mean": 26.4,
+      "min": 19.3,
+      "max": 33.5,
+      "sd": 7.1
+     },
+     "paragraphSpread": {
+      "mean": 74.7,
+      "min": 51.7,
+      "max": 97.7,
+      "sd": 23.0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 3.305,
+     "longSentencePct": 5.354,
+     "shortSentencePct": 3.699,
+     "sentenceSpread": 2.605,
+     "dialogueShare": 0.031,
+     "adverbPer1000": 1.859,
+     "passivePer1000": 1.234,
+     "lexicalDiversityPct": 1.284,
+     "firstPersonShare": 0.101,
+     "sensoryPer1000": 2.175,
+     "abstractPer1000": 2.601
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 2,
+     "sampleWords": 80000,
+     "windows": 16,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Miguel de Cervantes",
+      "title": "Don Quijote",
+      "year": "1605",
+      "language": "es",
+      "gutenberg": 2000,
+      "wordsInWork": 386614
+     },
+     {
+      "author": "Charles Dickens",
+      "title": "Great Expectations",
+      "year": "1861",
+      "language": "en",
+      "gutenberg": 1400,
+      "wordsInWork": 184478
+     }
+    ]
+   }
+  },
+  {
+   "id": "science_fiction",
+   "name": {
+    "es": "Ciencia ficción",
+    "en": "Science fiction"
+   },
+   "aliases": [
+    "ciencia ficción",
+    "ciencia ficcion",
+    "sci-fi",
+    "scifi",
+    "ciberpunk",
+    "distopía",
+    "distopia"
+   ],
+   "authors": [
+    "shelley",
+    "kafka"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "novum",
+      "name": {
+       "es": "El novum",
+       "en": "The novum"
+      },
+      "what": "Una sola idea nueva que cambia las reglas y se explora hasta sus consecuencias humanas.",
+      "weight": 0.9
+     },
+     {
+      "id": "worldbuilding_by_friction",
+      "name": {
+       "es": "Mundo por fricción",
+       "en": "Worldbuilding by friction"
+      },
+      "what": "El mundo se muestra por lo que cuesta, estorba o se dice mal, no por exposición.",
+      "weight": 0.8
+     },
+     {
+      "id": "human_stakes",
+      "name": {
+       "es": "Apuesta humana",
+       "en": "Human stakes"
+      },
+      "what": "La tecnología importa por lo que le hace a una persona concreta.",
+      "weight": 0.8
+     },
+     {
+      "id": "rule_consistency",
+      "name": {
+       "es": "Reglas coherentes",
+       "en": "Rule consistency"
+      },
+      "what": "Lo imposible tiene reglas y no se rompen para salir del apuro.",
+      "weight": 0.6
+     }
+    ],
+    "universe": [
+     "nave",
+     "colonia",
+     "máquina que decide",
+     "archivo",
+     "frontera",
+     "clon o copia",
+     "tiempo que se pliega"
+    ],
+    "pitfalls": [
+     "info-dump",
+     "tecnicismos sin consecuencia",
+     "giro que anula las reglas"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 25.794,
+      "min": 21.426,
+      "max": 31.894,
+      "sd": 4.356
+     },
+     "longSentencePct": {
+      "mean": 30.906,
+      "min": 20.896,
+      "max": 44.464,
+      "sd": 9.28
+     },
+     "shortSentencePct": {
+      "mean": 9.019,
+      "min": 5.476,
+      "max": 12.47,
+      "sd": 4.357
+     },
+     "sentenceSpread": {
+      "mean": 17.756,
+      "min": 14.521,
+      "max": 22.069,
+      "sd": 3.01
+     },
+     "dialogueShare": {
+      "mean": 0.058,
+      "min": 0.032,
+      "max": 0.094,
+      "sd": 0.048
+     },
+     "adverbPer1000": {
+      "mean": 15.393,
+      "min": 9.696,
+      "max": 20.409,
+      "sd": 2.249
+     },
+     "passivePer1000": {
+      "mean": 8.619,
+      "min": 6.83,
+      "max": 11.537,
+      "sd": 1.669
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.306,
+      "min": 22.023,
+      "max": 29.29,
+      "sd": 1.054
+     },
+     "firstPersonShare": {
+      "mean": 0.39,
+      "min": 0.029,
+      "max": 0.764,
+      "sd": 0.091
+     },
+     "sensoryPer1000": {
+      "mean": 12.262,
+      "min": 10.363,
+      "max": 15.037,
+      "sd": 1.75
+     },
+     "abstractPer1000": {
+      "mean": 17.65,
+      "min": 8.964,
+      "max": 27.218,
+      "sd": 2.054
+     },
+     "avgParagraphWords": {
+      "mean": 156.8,
+      "min": 94.2,
+      "max": 219.4,
+      "sd": 62.6
+     },
+     "shortParagraphPct": {
+      "mean": 7.6,
+      "min": 4,
+      "max": 11.2,
+      "sd": 3.6
+     },
+     "paragraphSpread": {
+      "mean": 119.9,
+      "min": 73.2,
+      "max": 166.6,
+      "sd": 46.7
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 4.356,
+     "longSentencePct": 9.28,
+     "shortSentencePct": 4.357,
+     "sentenceSpread": 3.01,
+     "dialogueShare": 0.048,
+     "adverbPer1000": 2.249,
+     "passivePer1000": 1.669,
+     "lexicalDiversityPct": 1.054,
+     "firstPersonShare": 0.091,
+     "sensoryPer1000": 1.75,
+     "abstractPer1000": 2.054
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 2,
+     "sampleWords": 60000,
+     "windows": 12,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Mary Shelley",
+      "title": "Frankenstein",
+      "year": "1818",
+      "language": "en",
+      "gutenberg": 84,
+      "wordsInWork": 75042
+     },
+     {
+      "author": "Franz Kafka",
+      "title": "Metamorphosis",
+      "year": "1915",
+      "language": "en",
+      "gutenberg": 5200,
+      "wordsInWork": 21935
+     }
+    ]
+   }
+  },
+  {
+   "id": "fantasy",
+   "name": {
+    "es": "Fantasía",
+    "en": "Fantasy"
+   },
+   "aliases": [
+    "fantasía",
+    "fantasia",
+    "fantasy",
+    "épica",
+    "epica",
+    "mitológico",
+    "mitologico"
+   ],
+   "authors": [
+    "melville"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "mythic_depth",
+      "name": {
+       "es": "Hondura mítica",
+       "en": "Mythic depth"
+      },
+      "what": "Hay una historia más vieja que la que se cuenta, y se asoma en nombres, canciones y ruinas.",
+      "weight": 0.8
+     },
+     {
+      "id": "costly_magic",
+      "name": {
+       "es": "Magia con coste",
+       "en": "Costly magic"
+      },
+      "what": "Lo extraordinario cuesta algo y tiene límites claros.",
+      "weight": 0.75
+     },
+     {
+      "id": "journey_structure",
+      "name": {
+       "es": "Estructura de viaje",
+       "en": "Journey structure"
+      },
+      "what": "El camino pone a prueba y cambia a quien lo hace.",
+      "weight": 0.65
+     },
+     {
+      "id": "place_names",
+      "name": {
+       "es": "Nombres de lugar vividos",
+       "en": "Lived place-names"
+      },
+      "what": "El mapa se siente por historias de sitios, no por listas.",
+      "weight": 0.5
+     }
+    ],
+    "universe": [
+     "mapa",
+     "espada o reliquia",
+     "bosque antiguo",
+     "maestro",
+     "profecía",
+     "criatura",
+     "ciudad perdida"
+    ],
+    "pitfalls": [
+     "nombres inventados sin peso",
+     "profecía que sustituye a la decisión"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 20.763,
+      "min": 18.505,
+      "max": 23.021,
+      "sd": 4.516
+     },
+     "longSentencePct": {
+      "mean": 22.15,
+      "min": 18.157,
+      "max": 26.142,
+      "sd": 7.985
+     },
+     "shortSentencePct": {
+      "mean": 23.925,
+      "min": 18.324,
+      "max": 29.526,
+      "sd": 11.202
+     },
+     "sentenceSpread": {
+      "mean": 20.6,
+      "min": 18.469,
+      "max": 22.731,
+      "sd": 4.262
+     },
+     "dialogueShare": {
+      "mean": 0.123,
+      "min": 0.091,
+      "max": 0.155,
+      "sd": 0.064
+     },
+     "adverbPer1000": {
+      "mean": 11.863,
+      "min": 10.745,
+      "max": 12.98,
+      "sd": 2.235
+     },
+     "passivePer1000": {
+      "mean": 6.112,
+      "min": 5.119,
+      "max": 7.106,
+      "sd": 1.987
+     },
+     "lexicalDiversityPct": {
+      "mean": 31.463,
+      "min": 30.315,
+      "max": 32.611,
+      "sd": 2.296
+     },
+     "firstPersonShare": {
+      "mean": 0.394,
+      "min": 0.311,
+      "max": 0.477,
+      "sd": 0.165
+     },
+     "sensoryPer1000": {
+      "mean": 15.7,
+      "min": 13.634,
+      "max": 17.766,
+      "sd": 4.132
+     },
+     "abstractPer1000": {
+      "mean": 9.1,
+      "min": 7.773,
+      "max": 10.426,
+      "sd": 2.653
+     },
+     "avgParagraphWords": {
+      "mean": 75.6,
+      "min": 75.6,
+      "max": 75.6,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 25.2,
+      "min": 25.2,
+      "max": 25.2,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 84.5,
+      "min": 84.5,
+      "max": 84.5,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 4.516,
+     "longSentencePct": 7.985,
+     "shortSentencePct": 11.202,
+     "sentenceSpread": 4.262,
+     "dialogueShare": 0.064,
+     "adverbPer1000": 2.235,
+     "passivePer1000": 1.987,
+     "lexicalDiversityPct": 2.296,
+     "firstPersonShare": 0.165,
+     "sensoryPer1000": 4.132,
+     "abstractPer1000": 2.653
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Herman Melville",
+      "title": "Moby Dick",
+      "year": "1851",
+      "language": "en",
+      "gutenberg": 2701,
+      "wordsInWork": 212796
+     }
+    ]
+   }
+  },
+  {
+   "id": "magical_realism",
+   "name": {
+    "es": "Realismo mágico",
+    "en": "Magical realism"
+   },
+   "aliases": [
+    "realismo mágico",
+    "realismo magico",
+    "magical realism",
+    "real maravilloso"
+   ],
+   "authors": [
+    "kafka",
+    "cervantes"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "flat_marvel",
+      "name": {
+       "es": "Lo maravilloso dicho con calma",
+       "en": "Marvel told flat"
+      },
+      "what": "Lo extraordinario se narra con el mismo tono que lo cotidiano; nadie se asombra.",
+      "weight": 0.95
+     },
+     {
+      "id": "generational_time",
+      "name": {
+       "es": "Tiempo de generaciones",
+       "en": "Generational time"
+      },
+      "what": "El tiempo es circular o heredado; los hechos se repiten con variación.",
+      "weight": 0.7
+     },
+     {
+      "id": "collective_voice",
+      "name": {
+       "es": "Voz colectiva",
+       "en": "Collective voice"
+      },
+      "what": "El pueblo o la familia como sujeto que recuerda.",
+      "weight": 0.6
+     },
+     {
+      "id": "political_undertow",
+      "name": {
+       "es": "Corriente política",
+       "en": "Political undertow"
+      },
+      "what": "La historia colectiva atraviesa lo íntimo.",
+      "weight": 0.55
+     }
+    ],
+    "universe": [
+     "pueblo",
+     "casa familiar",
+     "lluvia o plaga",
+     "retrato",
+     "muertos que vuelven",
+     "objeto con memoria"
+    ],
+    "pitfalls": [
+     "rareza gratuita",
+     "explicación del prodigio"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 35.463,
+      "min": 25.806,
+      "max": 44.911,
+      "sd": 5.88
+     },
+     "longSentencePct": {
+      "mean": 46.581,
+      "min": 31.636,
+      "max": 59.445,
+      "sd": 10.746
+     },
+     "shortSentencePct": {
+      "mean": 8.044,
+      "min": 5.476,
+      "max": 10.704,
+      "sd": 4.54
+     },
+     "sentenceSpread": {
+      "mean": 26.287,
+      "min": 17.981,
+      "max": 34.729,
+      "sd": 4.223
+     },
+     "dialogueShare": {
+      "mean": 0.028,
+      "min": -0.0,
+      "max": 0.07,
+      "sd": 0.021
+     },
+     "adverbPer1000": {
+      "mean": 11.062,
+      "min": 1.948,
+      "max": 20.409,
+      "sd": 1.336
+     },
+     "passivePer1000": {
+      "mean": 4.737,
+      "min": 2.013,
+      "max": 7.369,
+      "sd": 0.631
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.569,
+      "min": 22.023,
+      "max": 29.582,
+      "sd": 0.821
+     },
+     "firstPersonShare": {
+      "mean": 0.294,
+      "min": 0.029,
+      "max": 0.591,
+      "sd": 0.109
+     },
+     "sensoryPer1000": {
+      "mean": 7.707,
+      "min": 3.937,
+      "max": 11.238,
+      "sd": 1.114
+     },
+     "abstractPer1000": {
+      "mean": 9.582,
+      "min": 8.002,
+      "max": 11.224,
+      "sd": 2.197
+     },
+     "avgParagraphWords": {
+      "mean": 145.95,
+      "min": 72.5,
+      "max": 219.4,
+      "sd": 73.45
+     },
+     "shortParagraphPct": {
+      "mean": 11.65,
+      "min": 4,
+      "max": 19.3,
+      "sd": 7.65
+     },
+     "paragraphSpread": {
+      "mean": 132.15,
+      "min": 97.7,
+      "max": 166.6,
+      "sd": 34.45
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 5.88,
+     "longSentencePct": 10.746,
+     "shortSentencePct": 4.54,
+     "sentenceSpread": 4.223,
+     "dialogueShare": 0.021,
+     "adverbPer1000": 1.336,
+     "passivePer1000": 0.631,
+     "lexicalDiversityPct": 0.821,
+     "firstPersonShare": 0.109,
+     "sensoryPer1000": 1.114,
+     "abstractPer1000": 2.197
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 2,
+     "sampleWords": 60000,
+     "windows": 12,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Franz Kafka",
+      "title": "Metamorphosis",
+      "year": "1915",
+      "language": "en",
+      "gutenberg": 5200,
+      "wordsInWork": 21935
+     },
+     {
+      "author": "Miguel de Cervantes",
+      "title": "Don Quijote",
+      "year": "1605",
+      "language": "es",
+      "gutenberg": 2000,
+      "wordsInWork": 386614
+     }
+    ]
+   }
+  },
+  {
+   "id": "adventure",
+   "name": {
+    "es": "Aventura",
+    "en": "Adventure"
+   },
+   "aliases": [
+    "aventura",
+    "adventure",
+    "viaje",
+    "mar"
+   ],
+   "authors": [
+    "melville",
+    "doyle",
+    "cervantes"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "goal_and_obstacle",
+      "name": {
+       "es": "Meta y obstáculo",
+       "en": "Goal and obstacle"
+      },
+      "what": "Cada capítulo pone un obstáculo concreto ante una meta clara.",
+      "weight": 0.85
+     },
+     {
+      "id": "vivid_set_pieces",
+      "name": {
+       "es": "Escenas de gran formato",
+       "en": "Vivid set pieces"
+      },
+      "what": "Secuencias de acción con geografía clara.",
+      "weight": 0.8
+     },
+     {
+      "id": "digression_texture",
+      "name": {
+       "es": "Digresión con textura",
+       "en": "Textured digression"
+      },
+      "what": "El mundo del oficio (barco, caza, caza de ballenas) da cuerpo.",
+      "weight": 0.5
+     }
+    ],
+    "universe": [
+     "barco",
+     "tormenta",
+     "mapa",
+     "isla",
+     "tesoro",
+     "persecución"
+    ],
+    "pitfalls": [
+     "acción sin geografía",
+     "coincidencias salvadoras"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 23.582,
+      "min": 14.56,
+      "max": 44.911,
+      "sd": 3.517
+     },
+     "longSentencePct": {
+      "mean": 24.866,
+      "min": 8.956,
+      "max": 59.445,
+      "sd": 6.178
+     },
+     "shortSentencePct": {
+      "mean": 19.691,
+      "min": 6.072,
+      "max": 29.526,
+      "sd": 6.803
+     },
+     "sentenceSpread": {
+      "mean": 20.366,
+      "min": 12.701,
+      "max": 34.729,
+      "sd": 3.175
+     },
+     "dialogueShare": {
+      "mean": 0.176,
+      "min": -0.0,
+      "max": 0.39,
+      "sd": 0.073
+     },
+     "adverbPer1000": {
+      "mean": 8.732,
+      "min": 1.948,
+      "max": 12.98,
+      "sd": 1.553
+     },
+     "passivePer1000": {
+      "mean": 5.722,
+      "min": 2.013,
+      "max": 8.946,
+      "sd": 1.68
+     },
+     "lexicalDiversityPct": {
+      "mean": 27.9,
+      "min": 24.817,
+      "max": 32.611,
+      "sd": 1.595
+     },
+     "firstPersonShare": {
+      "mean": 0.496,
+      "min": 0.311,
+      "max": 0.601,
+      "sd": 0.136
+     },
+     "sensoryPer1000": {
+      "mean": 12.153,
+      "min": 3.937,
+      "max": 17.766,
+      "sd": 3.366
+     },
+     "abstractPer1000": {
+      "mean": 10.35,
+      "min": 7.773,
+      "max": 13.764,
+      "sd": 2.404
+     },
+     "avgParagraphWords": {
+      "mean": 57.175,
+      "min": 39.6,
+      "max": 75.6,
+      "sd": 16.918
+     },
+     "shortParagraphPct": {
+      "mean": 33.075,
+      "min": 19.3,
+      "max": 44.4,
+      "sd": 11.03
+     },
+     "paragraphSpread": {
+      "mean": 72.725,
+      "min": 54,
+      "max": 97.7,
+      "sd": 18.96
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 3.517,
+     "longSentencePct": 6.178,
+     "shortSentencePct": 6.803,
+     "sentenceSpread": 3.175,
+     "dialogueShare": 0.073,
+     "adverbPer1000": 1.553,
+     "passivePer1000": 1.68,
+     "lexicalDiversityPct": 1.595,
+     "firstPersonShare": 0.136,
+     "sensoryPer1000": 3.366,
+     "abstractPer1000": 2.404
+    },
+    "confidence": "high",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 4,
+     "sampleWords": 160000,
+     "windows": 32,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Herman Melville",
+      "title": "Moby Dick",
+      "year": "1851",
+      "language": "en",
+      "gutenberg": 2701,
+      "wordsInWork": 212796
+     },
+     {
+      "author": "Arthur Conan Doyle",
+      "title": "The Adventures of Sherlock Holmes",
+      "year": "1892",
+      "language": "en",
+      "gutenberg": 1661,
+      "wordsInWork": 104506
+     },
+     {
+      "author": "Arthur Conan Doyle",
+      "title": "The Hound of the Baskervilles",
+      "year": "1902",
+      "language": "en",
+      "gutenberg": 2852,
+      "wordsInWork": 59260
+     },
+     {
+      "author": "Miguel de Cervantes",
+      "title": "Don Quijote",
+      "year": "1605",
+      "language": "es",
+      "gutenberg": 2000,
+      "wordsInWork": 386614
+     }
+    ]
+   }
+  },
+  {
+   "id": "literary_fiction",
+   "name": {
+    "es": "Ficción literaria",
+    "en": "Literary fiction"
+   },
+   "aliases": [
+    "literaria",
+    "literary",
+    "novela de personajes"
+   ],
+   "authors": [
+    "kafka",
+    "dickens",
+    "austen"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "interiority",
+      "name": {
+       "es": "Interioridad",
+       "en": "Interiority"
+      },
+      "what": "La acción importa por lo que cambia dentro de alguien.",
+      "weight": 0.85
+     },
+     {
+      "id": "subtext",
+      "name": {
+       "es": "Subtexto",
+       "en": "Subtext"
+      },
+      "what": "Lo importante se dice de lado.",
+      "weight": 0.8
+     },
+     {
+      "id": "image_system",
+      "name": {
+       "es": "Sistema de imágenes",
+       "en": "Image system"
+      },
+      "what": "Unas pocas imágenes vuelven y cambian de sentido.",
+      "weight": 0.65
+     }
+    ],
+    "universe": [
+     "objeto recurrente",
+     "habitación",
+     "viaje",
+     "carta"
+    ],
+    "pitfalls": [
+     "frase bonita sin función",
+     "explicar el tema"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 21.317,
+      "min": 16.563,
+      "max": 31.894,
+      "sd": 2.816
+     },
+     "longSentencePct": {
+      "mean": 23.088,
+      "min": 12.772,
+      "max": 44.464,
+      "sd": 6.309
+     },
+     "shortSentencePct": {
+      "mean": 18.259,
+      "min": 5.476,
+      "max": 27.845,
+      "sd": 2.911
+     },
+     "sentenceSpread": {
+      "mean": 18.538,
+      "min": 16.253,
+      "max": 22.069,
+      "sd": 2.394
+     },
+     "dialogueShare": {
+      "mean": 0.179,
+      "min": 0.036,
+      "max": 0.304,
+      "sd": 0.055
+     },
+     "adverbPer1000": {
+      "mean": 14.563,
+      "min": 8.881,
+      "max": 20.409,
+      "sd": 2.074
+     },
+     "passivePer1000": {
+      "mean": 7.579,
+      "min": 4.791,
+      "max": 11.165,
+      "sd": 1.554
+     },
+     "lexicalDiversityPct": {
+      "mean": 24.063,
+      "min": 22.023,
+      "max": 25.741,
+      "sd": 0.862
+     },
+     "firstPersonShare": {
+      "mean": 0.349,
+      "min": 0.029,
+      "max": 0.669,
+      "sd": 0.07
+     },
+     "sensoryPer1000": {
+      "mean": 9.95,
+      "min": 4.818,
+      "max": 15.249,
+      "sd": 1.613
+     },
+     "abstractPer1000": {
+      "mean": 14.667,
+      "min": 8.964,
+      "max": 23.489,
+      "sd": 1.651
+     },
+     "avgParagraphWords": {
+      "mean": 105.767,
+      "min": 47.1,
+      "max": 219.4,
+      "sd": 80.365
+     },
+     "shortParagraphPct": {
+      "mean": 23.667,
+      "min": 4,
+      "max": 33.5,
+      "sd": 13.906
+     },
+     "paragraphSpread": {
+      "mean": 101.233,
+      "min": 51.7,
+      "max": 166.6,
+      "sd": 48.225
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 2.816,
+     "longSentencePct": 6.309,
+     "shortSentencePct": 2.911,
+     "sentenceSpread": 2.394,
+     "dialogueShare": 0.055,
+     "adverbPer1000": 2.074,
+     "passivePer1000": 1.554,
+     "lexicalDiversityPct": 0.862,
+     "firstPersonShare": 0.07,
+     "sensoryPer1000": 1.613,
+     "abstractPer1000": 1.651
+    },
+    "confidence": "high",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 3,
+     "sampleWords": 100000,
+     "windows": 20,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Franz Kafka",
+      "title": "Metamorphosis",
+      "year": "1915",
+      "language": "en",
+      "gutenberg": 5200,
+      "wordsInWork": 21935
+     },
+     {
+      "author": "Charles Dickens",
+      "title": "Great Expectations",
+      "year": "1861",
+      "language": "en",
+      "gutenberg": 1400,
+      "wordsInWork": 184478
+     },
+     {
+      "author": "Jane Austen",
+      "title": "Pride and Prejudice",
+      "year": "1813",
+      "language": "en",
+      "gutenberg": 1342,
+      "wordsInWork": 127360
+     }
+    ]
+   }
+  },
+  {
+   "id": "absurdist",
+   "name": {
+    "es": "Absurdo y alegoría",
+    "en": "Absurd & allegory"
+   },
+   "aliases": [
+    "absurdo",
+    "kafkiano",
+    "alegoría",
+    "alegoria"
+   ],
+   "authors": [
+    "kafka"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "flat_logic",
+      "name": {
+       "es": "Lógica fría",
+       "en": "Cold logic"
+      },
+      "what": "Lo imposible se trata con el lenguaje exacto de la burocracia o la rutina.",
+      "weight": 0.9
+     },
+     {
+      "id": "no_explanation",
+      "name": {
+       "es": "Sin explicación",
+       "en": "No explanation"
+      },
+      "what": "Nunca se aclara por qué ocurre; solo qué hace a la persona.",
+      "weight": 0.85
+     }
+    ],
+    "universe": [
+     "oficina",
+     "familia",
+     "juicio",
+     "transformación"
+    ],
+    "pitfalls": [
+     "moraleja"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 28.85,
+      "min": 25.806,
+      "max": 31.894,
+      "sd": 6.088
+     },
+     "longSentencePct": {
+      "mean": 38.05,
+      "min": 31.636,
+      "max": 44.464,
+      "sd": 12.828
+     },
+     "shortSentencePct": {
+      "mean": 7.7,
+      "min": 5.476,
+      "max": 9.924,
+      "sd": 4.448
+     },
+     "sentenceSpread": {
+      "mean": 20.025,
+      "min": 17.981,
+      "max": 22.069,
+      "sd": 4.087
+     },
+     "dialogueShare": {
+      "mean": 0.053,
+      "min": 0.036,
+      "max": 0.07,
+      "sd": 0.033
+     },
+     "adverbPer1000": {
+      "mean": 19.625,
+      "min": 18.841,
+      "max": 20.409,
+      "sd": 1.567
+     },
+     "passivePer1000": {
+      "mean": 7.1,
+      "min": 6.83,
+      "max": 7.369,
+      "sd": 0.539
+     },
+     "lexicalDiversityPct": {
+      "mean": 22.2,
+      "min": 22.023,
+      "max": 22.377,
+      "sd": 0.354
+     },
+     "firstPersonShare": {
+      "mean": 0.068,
+      "min": 0.029,
+      "max": 0.107,
+      "sd": 0.078
+     },
+     "sensoryPer1000": {
+      "mean": 10.8,
+      "min": 10.363,
+      "max": 11.238,
+      "sd": 0.875
+     },
+     "abstractPer1000": {
+      "mean": 9.55,
+      "min": 8.964,
+      "max": 10.136,
+      "sd": 1.172
+     },
+     "avgParagraphWords": {
+      "mean": 219.4,
+      "min": 219.4,
+      "max": 219.4,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 4,
+      "min": 4,
+      "max": 4,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 166.6,
+      "min": 166.6,
+      "max": 166.6,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 6.088,
+     "longSentencePct": 12.828,
+     "shortSentencePct": 4.448,
+     "sentenceSpread": 4.087,
+     "dialogueShare": 0.033,
+     "adverbPer1000": 1.567,
+     "passivePer1000": 0.539,
+     "lexicalDiversityPct": 0.354,
+     "firstPersonShare": 0.078,
+     "sensoryPer1000": 0.875,
+     "abstractPer1000": 1.172
+    },
+    "confidence": "low",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 20000,
+     "windows": 4,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Franz Kafka",
+      "title": "Metamorphosis",
+      "year": "1915",
+      "language": "en",
+      "gutenberg": 5200,
+      "wordsInWork": 21935
+     }
+    ]
+   }
+  },
+  {
+   "id": "thriller",
+   "name": {
+    "es": "Thriller",
+    "en": "Thriller"
+   },
+   "aliases": [
+    "thriller",
+    "suspense",
+    "intriga"
+   ],
+   "authors": [
+    "doyle",
+    "stoker"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "ticking_clock",
+      "name": {
+       "es": "Cuenta atrás",
+       "en": "Ticking clock"
+      },
+      "what": "Una fecha o un límite aprieta cada escena.",
+      "weight": 0.8
+     },
+     {
+      "id": "information_gap",
+      "name": {
+       "es": "Hueco de información",
+       "en": "Information gap"
+      },
+      "what": "El lector sabe algo que el personaje no, o al revés, y duele.",
+      "weight": 0.8
+     },
+     {
+      "id": "chapter_hooks",
+      "name": {
+       "es": "Ganchos de capítulo",
+       "en": "Chapter hooks"
+      },
+      "what": "Cada capítulo cierra con una pregunta nueva, no con la misma.",
+      "weight": 0.6
+     }
+    ],
+    "universe": [
+     "persecución",
+     "secreto",
+     "identidad falsa",
+     "archivo"
+    ],
+    "pitfalls": [
+     "giro que no estaba sembrado",
+     "ganchos repetidos"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 16.7,
+      "min": 14.56,
+      "max": 19.719,
+      "sd": 2.031
+     },
+     "longSentencePct": {
+      "mean": 12.362,
+      "min": 8.956,
+      "max": 16.994,
+      "sd": 4.091
+     },
+     "shortSentencePct": {
+      "mean": 20.342,
+      "min": 12.516,
+      "max": 29.29,
+      "sd": 5.165
+     },
+     "sentenceSpread": {
+      "mean": 14.158,
+      "min": 12.701,
+      "max": 16.053,
+      "sd": 1.86
+     },
+     "dialogueShare": {
+      "mean": 0.241,
+      "min": 0.116,
+      "max": 0.39,
+      "sd": 0.094
+     },
+     "adverbPer1000": {
+      "mean": 10.242,
+      "min": 9.062,
+      "max": 11.396,
+      "sd": 1.691
+     },
+     "passivePer1000": {
+      "mean": 6.65,
+      "min": 5.133,
+      "max": 8.946,
+      "sd": 1.615
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.25,
+      "min": 23.716,
+      "max": 26.433,
+      "sd": 1.487
+     },
+     "firstPersonShare": {
+      "mean": 0.534,
+      "min": 0.457,
+      "max": 0.601,
+      "sd": 0.108
+     },
+     "sensoryPer1000": {
+      "mean": 14.004,
+      "min": 11.58,
+      "max": 16.989,
+      "sd": 4.082
+     },
+     "abstractPer1000": {
+      "mean": 10.329,
+      "min": 7.422,
+      "max": 13.764,
+      "sd": 1.832
+     },
+     "avgParagraphWords": {
+      "mean": 51.433,
+      "min": 39.6,
+      "max": 73.7,
+      "sd": 15.755
+     },
+     "shortParagraphPct": {
+      "mean": 40.433,
+      "min": 33.5,
+      "max": 44.4,
+      "sd": 4.92
+     },
+     "paragraphSpread": {
+      "mean": 68.633,
+      "min": 54,
+      "max": 97.2,
+      "sd": 20.202
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 2.031,
+     "longSentencePct": 4.091,
+     "shortSentencePct": 5.165,
+     "sentenceSpread": 1.86,
+     "dialogueShare": 0.094,
+     "adverbPer1000": 1.691,
+     "passivePer1000": 1.615,
+     "lexicalDiversityPct": 1.487,
+     "firstPersonShare": 0.108,
+     "sensoryPer1000": 4.082,
+     "abstractPer1000": 1.832
+    },
+    "confidence": "high",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 3,
+     "sampleWords": 120000,
+     "windows": 24,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Arthur Conan Doyle",
+      "title": "The Adventures of Sherlock Holmes",
+      "year": "1892",
+      "language": "en",
+      "gutenberg": 1661,
+      "wordsInWork": 104506
+     },
+     {
+      "author": "Arthur Conan Doyle",
+      "title": "The Hound of the Baskervilles",
+      "year": "1902",
+      "language": "en",
+      "gutenberg": 2852,
+      "wordsInWork": 59260
+     },
+     {
+      "author": "Bram Stoker",
+      "title": "Dracula",
+      "year": "1897",
+      "language": "en",
+      "gutenberg": 345,
+      "wordsInWork": 161321
+     }
+    ]
+   }
+  },
+  {
+   "id": "weird_fiction",
+   "name": {
+    "es": "Weird fiction",
+    "en": "Weird fiction"
+   },
+   "aliases": [
+    "weird fiction",
+    "weird",
+    "ficcion extraña",
+    "ficción extraña",
+    "lo raro"
+   ],
+   "authors": [
+    "lovecraft",
+    "hodgson",
+    "kafka",
+    "borges"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "wrongness",
+      "name": {
+       "es": "Lo que no encaja",
+       "en": "Wrongness"
+      },
+      "what": "Un detalle que no encaja desequilibra una realidad creíble y no se corrige nunca.",
+      "weight": 0.9
+     },
+     {
+      "id": "mundane_collapse",
+      "name": {
+       "es": "Lo cotidiano que cede",
+       "en": "Mundane collapse"
+      },
+      "what": "La rutina se agrieta sin aviso: el horror llega por la logística.",
+      "weight": 0.75
+     },
+     {
+      "id": "unresolved_end",
+      "name": {
+       "es": "Final abierto",
+       "en": "Unresolved end"
+      },
+      "what": "Sin explicación ni exorcismo: queda la marca.",
+      "weight": 0.7
+     },
+     {
+      "id": "lyrical_dread",
+      "name": {
+       "es": "Pavor lírico",
+       "en": "Lyrical dread"
+      },
+      "what": "Prosa bella al servicio de lo inquietante.",
+      "weight": 0.5
+     }
+    ],
+    "universe": [
+     "edificio imposible",
+     "objeto sin origen",
+     "pueblo sin mapa",
+     "sonido sin fuente",
+     "habitante de más"
+    ],
+    "pitfalls": [
+     "monstruo que se explica",
+     "lista de rarezas sin consecuencia"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 24.538,
+      "min": 16.524,
+      "max": 31.894,
+      "sd": 2.989
+     },
+     "longSentencePct": {
+      "mean": 27.933,
+      "min": 9.353,
+      "max": 44.464,
+      "sd": 6.241
+     },
+     "shortSentencePct": {
+      "mean": 7.879,
+      "min": 2.925,
+      "max": 14.381,
+      "sd": 3.228
+     },
+     "sentenceSpread": {
+      "mean": 15.037,
+      "min": 10.041,
+      "max": 22.069,
+      "sd": 1.96
+     },
+     "dialogueShare": {
+      "mean": 0.028,
+      "min": 0.005,
+      "max": 0.07,
+      "sd": 0.021
+     },
+     "adverbPer1000": {
+      "mean": 20.163,
+      "min": 17.95,
+      "max": 23.317,
+      "sd": 1.925
+     },
+     "passivePer1000": {
+      "mean": 6.858,
+      "min": 5.262,
+      "max": 7.85,
+      "sd": 0.622
+     },
+     "lexicalDiversityPct": {
+      "mean": 27.692,
+      "min": 22.023,
+      "max": 35.725,
+      "sd": 0.802
+     },
+     "firstPersonShare": {
+      "mean": 0.436,
+      "min": 0.029,
+      "max": 0.874,
+      "sd": 0.061
+     },
+     "sensoryPer1000": {
+      "mean": 15.979,
+      "min": 10.363,
+      "max": 27.63,
+      "sd": 2.47
+     },
+     "abstractPer1000": {
+      "mean": 13.725,
+      "min": 8.964,
+      "max": 21.375,
+      "sd": 2.77
+     },
+     "avgParagraphWords": {
+      "mean": 126.333,
+      "min": 63.9,
+      "max": 219.4,
+      "sd": 67.076
+     },
+     "shortParagraphPct": {
+      "mean": 11.4,
+      "min": 4,
+      "max": 16.8,
+      "sd": 5.414
+     },
+     "paragraphSpread": {
+      "mean": 93.067,
+      "min": 43.9,
+      "max": 166.6,
+      "sd": 52.972
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 2.989,
+     "longSentencePct": 6.241,
+     "shortSentencePct": 3.228,
+     "sentenceSpread": 1.96,
+     "dialogueShare": 0.021,
+     "adverbPer1000": 1.925,
+     "passivePer1000": 0.622,
+     "lexicalDiversityPct": 0.802,
+     "firstPersonShare": 0.061,
+     "sensoryPer1000": 2.47,
+     "abstractPer1000": 2.77
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 3,
+     "sampleWords": 70000,
+     "windows": 14,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "H. P. Lovecraft",
+      "title": "The Call of Cthulhu",
+      "year": "1928",
+      "language": "en",
+      "gutenberg": 68283,
+      "wordsInWork": 11968
+     },
+     {
+      "author": "William Hope Hodgson",
+      "title": "The House on the Borderland",
+      "year": "1908",
+      "language": "en",
+      "gutenberg": 10002,
+      "wordsInWork": 50928
+     },
+     {
+      "author": "Franz Kafka",
+      "title": "Metamorphosis",
+      "year": "1915",
+      "language": "en",
+      "gutenberg": 5200,
+      "wordsInWork": 21935
+     }
+    ]
+   }
+  },
+  {
+   "id": "new_weird",
+   "name": {
+    "es": "New weird",
+    "en": "New weird"
+   },
+   "aliases": [
+    "new weird",
+    "nuevo weird",
+    "weird urbano"
+   ],
+   "authors": [],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "city_as_organism",
+      "name": {
+       "es": "Ciudad como organismo",
+       "en": "City as organism"
+      },
+      "what": "La ciudad es un cuerpo con biología rara que se describe con precisión clínica.",
+      "weight": 0.85
+     },
+     {
+      "id": "hybrid_logic",
+      "name": {
+       "es": "Lógica híbrida",
+       "en": "Hybrid logic"
+      },
+      "what": "Ciencia, magia y burocracia conviven sin jerarquía.",
+      "weight": 0.75
+     },
+     {
+      "id": "body_horror_texture",
+      "name": {
+       "es": "Textura corporal",
+       "en": "Body-horror texture"
+      },
+      "what": "Lo orgánico y lo mecánico se mezclan en lo cotidiano.",
+      "weight": 0.65
+     }
+    ],
+    "universe": [
+     "ciudad viva",
+     "criatura burocrática",
+     "facción de ciencia y culto",
+     "ruina biológica"
+    ],
+    "pitfalls": [
+     "rareza por rareza",
+     "mundo sin fricción humana"
+    ]
+   },
+   "measured": null
+  },
+  {
+   "id": "domestic_noir",
+   "name": {
+    "es": "Domestic noir",
+    "en": "Domestic noir"
+   },
+   "aliases": [
+    "domestic noir",
+    "thriller doméstico",
+    "thriller domestico",
+    "suspense doméstico"
+   ],
+   "authors": [],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "unreliable_insider",
+      "name": {
+       "es": "Alguien de dentro que no es fiable",
+       "en": "Unreliable insider"
+      },
+      "what": "La narradora vive el peligro desde la casa y no sabe a quién creer, ni a sí misma.",
+      "weight": 0.9
+     },
+     {
+      "id": "slow_reveal_of_spouse",
+      "name": {
+       "es": "Revelación lenta del otro",
+       "en": "Slow reveal of the partner"
+      },
+      "what": "La persona más cercana se vuelve ilegible capítulo a capítulo.",
+      "weight": 0.75
+     },
+     {
+      "id": "dual_timeline",
+      "name": {
+       "es": "Doble línea temporal",
+       "en": "Dual timeline"
+      },
+      "what": "Antes y después se alternan para sembrar y cobrar.",
+      "weight": 0.65
+     }
+    ],
+    "universe": [
+     "cocina",
+     "dormitorio",
+     "teléfono",
+     "coche",
+     "vecino",
+     "terapia"
+    ],
+    "pitfalls": [
+     "giro final que no estaba sembrado",
+     "explicar la trampa"
+    ]
+   },
+   "measured": null
+  },
+  {
+   "id": "noir",
+   "name": {
+    "es": "Novela negra",
+    "en": "Noir"
+   },
+   "aliases": [
+    "noir",
+    "novela negra",
+    "hardboiled",
+    "negra"
+   ],
+   "authors": [
+    "chandler"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "moral_fatigue",
+      "name": {
+       "es": "Fatiga moral",
+       "en": "Moral fatigue"
+      },
+      "what": "Quien investiga sabe que ganar no limpia nada.",
+      "weight": 0.8
+     },
+     {
+      "id": "city_voice",
+      "name": {
+       "es": "La voz de la ciudad",
+       "en": "City voice"
+      },
+      "what": "El narrador habla con símil seco y la ciudad es un estado de ánimo.",
+      "weight": 0.8
+     },
+     {
+      "id": "corruption_web",
+      "name": {
+       "es": "Red de corrupción",
+       "en": "Corruption web"
+      },
+      "what": "El caso se abre hacia arriba: poder, dinero, favores.",
+      "weight": 0.7
+     }
+    ],
+    "universe": [
+     "bar",
+     "despacho",
+     "lluvia",
+     "cliente",
+     "policía comprado",
+     "archivo"
+    ],
+    "pitfalls": [
+     "símil gratuito",
+     "detective invulnerable"
+    ]
+   },
+   "measured": null
+  },
+  {
+   "id": "southern_gothic",
+   "name": {
+    "es": "Gótico sureño",
+    "en": "Southern gothic"
+   },
+   "aliases": [
+    "gótico sureño",
+    "gotico sureño",
+    "southern gothic"
+   ],
+   "authors": [
+    "mccarthy"
+   ],
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     {
+      "id": "decay_and_grotesque",
+      "name": {
+       "es": "Decadencia y grotesco",
+       "en": "Decay and grotesque"
+      },
+      "what": "Lo decrépito y lo deforme dicen la verdad moral del lugar.",
+      "weight": 0.85
+     },
+     {
+      "id": "violence_without_comment",
+      "name": {
+       "es": "Violencia sin comentario",
+       "en": "Violence without comment"
+      },
+      "what": "Lo atroz se cuenta con frase llana.",
+      "weight": 0.7
+     },
+     {
+      "id": "religion_and_guilt",
+      "name": {
+       "es": "Religión y culpa",
+       "en": "Religion and guilt"
+      },
+      "what": "La fe como herida y lenguaje.",
+      "weight": 0.7
+     }
+    ],
+    "universe": [
+     "porche",
+     "río",
+     "iglesia",
+     "finca en ruina",
+     "predicador",
+     "cacería"
+    ],
+    "pitfalls": [
+     "folclore de postal"
+    ]
+   },
+   "measured": null
+  }
+ ],
+ "authors": [
+  {
+   "id": "poe",
+   "name": "Edgar Allan Poe",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "gothic_horror": 0.9,
+    "psychological_horror": 1.0,
+    "mystery": 0.5
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "obsessive_voice",
+     "single_effect",
+     "confession_frame",
+     "guilt_object",
+     "perception_slip"
+    ],
+    "signature": [
+     "primera persona que se delata",
+     "repetición rítmica deliberada (no tic) que sube la tensión",
+     "objeto-símbolo (corazón, cuervo, ojo)",
+     "muerte bella y entierro prematuro",
+     "final que cierra el efecto, no explica"
+    ],
+    "avoid": [
+     "presagios genéricos",
+     "explicar el miedo"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 24.25,
+      "min": 22.08,
+      "max": 26.486,
+      "sd": 3.656
+     },
+     "longSentencePct": {
+      "mean": 26.669,
+      "min": 21.684,
+      "max": 31.54,
+      "sd": 8.668
+     },
+     "shortSentencePct": {
+      "mean": 8.113,
+      "min": 5.012,
+      "max": 10.603,
+      "sd": 3.54
+     },
+     "sentenceSpread": {
+      "mean": 18.775,
+      "min": 16.718,
+      "max": 21.745,
+      "sd": 3.226
+     },
+     "dialogueShare": {
+      "mean": 0.04,
+      "min": 0.016,
+      "max": 0.064,
+      "sd": 0.042
+     },
+     "adverbPer1000": {
+      "mean": 16.344,
+      "min": 14.903,
+      "max": 18.346,
+      "sd": 2.661
+     },
+     "passivePer1000": {
+      "mean": 10.562,
+      "min": 7.666,
+      "max": 14.924,
+      "sd": 3.26
+     },
+     "lexicalDiversityPct": {
+      "mean": 29.494,
+      "min": 26.688,
+      "max": 31.956,
+      "sd": 2.856
+     },
+     "firstPersonShare": {
+      "mean": 0.574,
+      "min": 0.353,
+      "max": 0.734,
+      "sd": 0.216
+     },
+     "sensoryPer1000": {
+      "mean": 12.988,
+      "min": 9.105,
+      "max": 19.345,
+      "sd": 5.339
+     },
+     "abstractPer1000": {
+      "mean": 26.2,
+      "min": 21.719,
+      "max": 30.457,
+      "sd": 5.885
+     },
+     "avgParagraphWords": {
+      "mean": 101.55,
+      "min": 93.8,
+      "max": 109.3,
+      "sd": 7.75
+     },
+     "shortParagraphPct": {
+      "mean": 21.7,
+      "min": 21,
+      "max": 22.4,
+      "sd": 0.7
+     },
+     "paragraphSpread": {
+      "mean": 109.3,
+      "min": 94,
+      "max": 124.6,
+      "sd": 15.3
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 3.656,
+     "longSentencePct": 8.668,
+     "shortSentencePct": 3.54,
+     "sentenceSpread": 3.226,
+     "dialogueShare": 0.042,
+     "adverbPer1000": 2.661,
+     "passivePer1000": 3.26,
+     "lexicalDiversityPct": 2.856,
+     "firstPersonShare": 0.216,
+     "sensoryPer1000": 5.339,
+     "abstractPer1000": 5.885
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 2,
+     "sampleWords": 80000,
+     "windows": 16,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Edgar Allan Poe",
+      "title": "Works vol. 1 (tales)",
+      "year": "1840s",
+      "language": "en",
+      "gutenberg": 2147,
+      "wordsInWork": 90359
+     },
+     {
+      "author": "Edgar Allan Poe",
+      "title": "Works vol. 2 (tales)",
+      "year": "1840s",
+      "language": "en",
+      "gutenberg": 2148,
+      "wordsInWork": 95043
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "lovecraft",
+   "name": "H. P. Lovecraft",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "cosmic_horror": 1.0,
+    "gothic_horror": 0.4
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "indifferent_cosmos",
+     "gradual_revelation",
+     "scholar_narrator",
+     "the_unnameable",
+     "forbidden_knowledge",
+     "deep_time"
+    ],
+    "signature": [
+     "documentos y testimonios ensamblados",
+     "adjetivación de lo indescriptible con detalle exacto",
+     "arquitectura imposible",
+     "ritmo de frase largo y acumulativo",
+     "narrador que ya no confía en su cordura"
+    ],
+    "avoid": [
+     "monstruo explicado",
+     "pavor sin objeto concreto"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 27.3,
+      "min": 26.8,
+      "max": 27.8,
+      "sd": 1
+     },
+     "longSentencePct": {
+      "mean": 34.6,
+      "min": 33.45,
+      "max": 35.75,
+      "sd": 2.3
+     },
+     "shortSentencePct": {
+      "mean": 3.55,
+      "min": 2.925,
+      "max": 4.175,
+      "sd": 1.25
+     },
+     "sentenceSpread": {
+      "mean": 14.4,
+      "min": 14.15,
+      "max": 14.65,
+      "sd": 0.5
+     },
+     "dialogueShare": {
+      "mean": 0.015,
+      "min": 0.011,
+      "max": 0.019,
+      "sd": 0.008
+     },
+     "adverbPer1000": {
+      "mean": 18.8,
+      "min": 17.95,
+      "max": 19.65,
+      "sd": 1.7
+     },
+     "passivePer1000": {
+      "mean": 7.7,
+      "min": 7.55,
+      "max": 7.85,
+      "sd": 0.3
+     },
+     "lexicalDiversityPct": {
+      "mean": 35.15,
+      "min": 34.575,
+      "max": 35.725,
+      "sd": 1.15
+     },
+     "firstPersonShare": {
+      "mean": 0.39,
+      "min": 0.36,
+      "max": 0.42,
+      "sd": 0.06
+     },
+     "sensoryPer1000": {
+      "mean": 11.95,
+      "min": 11.125,
+      "max": 12.775,
+      "sd": 1.65
+     },
+     "abstractPer1000": {
+      "mean": 19.25,
+      "min": 17.125,
+      "max": 21.375,
+      "sd": 4.25
+     },
+     "avgParagraphWords": {
+      "mean": 95.7,
+      "min": 95.7,
+      "max": 95.7,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 16.8,
+      "min": 16.8,
+      "max": 16.8,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 68.7,
+      "min": 68.7,
+      "max": 68.7,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 1,
+     "longSentencePct": 2.3,
+     "shortSentencePct": 1.25,
+     "sentenceSpread": 0.5,
+     "dialogueShare": 0.008,
+     "adverbPer1000": 1.7,
+     "passivePer1000": 0.3,
+     "lexicalDiversityPct": 1.15,
+     "firstPersonShare": 0.06,
+     "sensoryPer1000": 1.65,
+     "abstractPer1000": 4.25
+    },
+    "confidence": "low",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 10000,
+     "windows": 2,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "H. P. Lovecraft",
+      "title": "The Call of Cthulhu",
+      "year": "1928",
+      "language": "en",
+      "gutenberg": 68283,
+      "wordsInWork": 11968
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "shelley",
+   "name": "Mary Shelley",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "gothic_horror": 0.7,
+    "science_fiction": 0.8
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "place_as_character",
+     "forbidden_knowledge",
+     "confession_frame"
+    ],
+    "signature": [
+     "relatos enmarcados (carta dentro de carta)",
+     "la criatura como voz moral",
+     "paisaje sublime que refleja el ánimo"
+    ],
+    "avoid": [
+     "sermón moral explícito"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 22.738,
+      "min": 21.426,
+      "max": 24.05,
+      "sd": 2.624
+     },
+     "longSentencePct": {
+      "mean": 23.762,
+      "min": 20.896,
+      "max": 26.628,
+      "sd": 5.733
+     },
+     "shortSentencePct": {
+      "mean": 10.338,
+      "min": 8.205,
+      "max": 12.47,
+      "sd": 4.265
+     },
+     "sentenceSpread": {
+      "mean": 15.488,
+      "min": 14.521,
+      "max": 16.455,
+      "sd": 1.934
+     },
+     "dialogueShare": {
+      "mean": 0.063,
+      "min": 0.032,
+      "max": 0.094,
+      "sd": 0.062
+     },
+     "adverbPer1000": {
+      "mean": 11.162,
+      "min": 9.696,
+      "max": 12.628,
+      "sd": 2.932
+     },
+     "passivePer1000": {
+      "mean": 10.138,
+      "min": 8.739,
+      "max": 11.537,
+      "sd": 2.799
+     },
+     "lexicalDiversityPct": {
+      "mean": 28.412,
+      "min": 27.534,
+      "max": 29.29,
+      "sd": 1.755
+     },
+     "firstPersonShare": {
+      "mean": 0.712,
+      "min": 0.659,
+      "max": 0.764,
+      "sd": 0.105
+     },
+     "sensoryPer1000": {
+      "mean": 13.725,
+      "min": 12.412,
+      "max": 15.037,
+      "sd": 2.625
+     },
+     "abstractPer1000": {
+      "mean": 25.75,
+      "min": 24.282,
+      "max": 27.218,
+      "sd": 2.935
+     },
+     "avgParagraphWords": {
+      "mean": 94.2,
+      "min": 94.2,
+      "max": 94.2,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 11.2,
+      "min": 11.2,
+      "max": 11.2,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 73.2,
+      "min": 73.2,
+      "max": 73.2,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 2.624,
+     "longSentencePct": 5.733,
+     "shortSentencePct": 4.265,
+     "sentenceSpread": 1.934,
+     "dialogueShare": 0.062,
+     "adverbPer1000": 2.932,
+     "passivePer1000": 2.799,
+     "lexicalDiversityPct": 1.755,
+     "firstPersonShare": 0.105,
+     "sensoryPer1000": 2.625,
+     "abstractPer1000": 2.935
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Mary Shelley",
+      "title": "Frankenstein",
+      "year": "1818",
+      "language": "en",
+      "gutenberg": 84,
+      "wordsInWork": 75042
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "stoker",
+   "name": "Bram Stoker",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "gothic_horror": 0.8,
+    "thriller": 0.5
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "dread_by_accumulation",
+     "place_as_character",
+     "inherited_secret"
+    ],
+    "signature": [
+     "novela epistolar y de diarios",
+     "amenaza que se documenta",
+     "grupo que se organiza contra el mal"
+    ],
+    "avoid": [
+     "coincidencias de coordinación"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 18.613,
+      "min": 17.507,
+      "max": 19.719,
+      "sd": 2.212
+     },
+     "longSentencePct": {
+      "mean": 14.887,
+      "min": 12.78,
+      "max": 16.994,
+      "sd": 4.213
+     },
+     "shortSentencePct": {
+      "mean": 14.575,
+      "min": 12.516,
+      "max": 16.634,
+      "sd": 4.118
+     },
+     "sentenceSpread": {
+      "mean": 14.163,
+      "min": 13.414,
+      "max": 14.912,
+      "sd": 1.499
+     },
+     "dialogueShare": {
+      "mean": 0.147,
+      "min": 0.116,
+      "max": 0.177,
+      "sd": 0.061
+     },
+     "adverbPer1000": {
+      "mean": 10.163,
+      "min": 9.062,
+      "max": 11.264,
+      "sd": 2.201
+     },
+     "passivePer1000": {
+      "mean": 5.55,
+      "min": 5.133,
+      "max": 5.967,
+      "sd": 0.835
+     },
+     "lexicalDiversityPct": {
+      "mean": 24.55,
+      "min": 23.716,
+      "max": 25.384,
+      "sd": 1.667
+     },
+     "firstPersonShare": {
+      "mean": 0.536,
+      "min": 0.494,
+      "max": 0.579,
+      "sd": 0.085
+     },
+     "sensoryPer1000": {
+      "mean": 13.713,
+      "min": 11.58,
+      "max": 15.845,
+      "sd": 4.265
+     },
+     "abstractPer1000": {
+      "mean": 8.3,
+      "min": 7.422,
+      "max": 9.178,
+      "sd": 1.756
+     },
+     "avgParagraphWords": {
+      "mean": 73.7,
+      "min": 73.7,
+      "max": 73.7,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 33.5,
+      "min": 33.5,
+      "max": 33.5,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 97.2,
+      "min": 97.2,
+      "max": 97.2,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 2.212,
+     "longSentencePct": 4.213,
+     "shortSentencePct": 4.118,
+     "sentenceSpread": 1.499,
+     "dialogueShare": 0.061,
+     "adverbPer1000": 2.201,
+     "passivePer1000": 0.835,
+     "lexicalDiversityPct": 1.667,
+     "firstPersonShare": 0.085,
+     "sensoryPer1000": 4.265,
+     "abstractPer1000": 1.756
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Bram Stoker",
+      "title": "Dracula",
+      "year": "1897",
+      "language": "en",
+      "gutenberg": 345,
+      "wordsInWork": 161321
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "stevenson",
+   "name": "Robert Louis Stevenson",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "gothic_horror": 0.6,
+    "psychological_horror": 0.8,
+    "adventure": 0.5
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "single_effect",
+     "unreliable_witness",
+     "confession_frame"
+    ],
+    "signature": [
+     "revelación diferida en un documento final",
+     "ciudad como laberinto moral",
+     "economía de frase"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": null
+  },
+  {
+   "id": "wilde",
+   "name": "Oscar Wilde",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "gothic_horror": 0.5,
+    "literary_fiction": 0.7,
+    "romance_drama": 0.4
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "guilt_object",
+     "dialogue_as_duel",
+     "image_system"
+    ],
+    "signature": [
+     "diálogo epigramático",
+     "objeto que carga la culpa (el retrato)",
+     "esteticismo"
+    ],
+    "avoid": [
+     "aforismo sin personaje"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 13.25,
+      "min": 11.049,
+      "max": 15.451,
+      "sd": 4.402
+     },
+     "longSentencePct": {
+      "mean": 6.587,
+      "min": 3.296,
+      "max": 9.878,
+      "sd": 6.582
+     },
+     "shortSentencePct": {
+      "mean": 29.588,
+      "min": 26.803,
+      "max": 32.373,
+      "sd": 5.57
+     },
+     "sentenceSpread": {
+      "mean": 12.187,
+      "min": 9.557,
+      "max": 14.817,
+      "sd": 5.26
+     },
+     "dialogueShare": {
+      "mean": 0.223,
+      "min": 0.173,
+      "max": 0.273,
+      "sd": 0.1
+     },
+     "adverbPer1000": {
+      "mean": 11.588,
+      "min": 10.595,
+      "max": 12.581,
+      "sd": 1.986
+     },
+     "passivePer1000": {
+      "mean": 6.05,
+      "min": 5.208,
+      "max": 6.892,
+      "sd": 1.684
+     },
+     "lexicalDiversityPct": {
+      "mean": 26.362,
+      "min": 25.209,
+      "max": 27.514,
+      "sd": 2.305
+     },
+     "firstPersonShare": {
+      "mean": 0.365,
+      "min": 0.293,
+      "max": 0.437,
+      "sd": 0.144
+     },
+     "sensoryPer1000": {
+      "mean": 17.263,
+      "min": 15.013,
+      "max": 19.513,
+      "sd": 4.5
+     },
+     "abstractPer1000": {
+      "mean": 10.263,
+      "min": 8.355,
+      "max": 12.171,
+      "sd": 3.815
+     },
+     "avgParagraphWords": {
+      "mean": 51.8,
+      "min": 51.8,
+      "max": 51.8,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 33,
+      "min": 33,
+      "max": 33,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 72.9,
+      "min": 72.9,
+      "max": 72.9,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 4.402,
+     "longSentencePct": 6.582,
+     "shortSentencePct": 5.57,
+     "sentenceSpread": 5.26,
+     "dialogueShare": 0.1,
+     "adverbPer1000": 1.986,
+     "passivePer1000": 1.684,
+     "lexicalDiversityPct": 2.305,
+     "firstPersonShare": 0.144,
+     "sensoryPer1000": 4.5,
+     "abstractPer1000": 3.815
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Oscar Wilde",
+      "title": "The Picture of Dorian Gray",
+      "year": "1890",
+      "language": "en",
+      "gutenberg": 174,
+      "wordsInWork": 78979
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "james",
+   "name": "Henry James",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "psychological_horror": 0.9,
+    "gothic_horror": 0.6,
+    "literary_fiction": 0.8
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "unreliable_witness",
+     "ambiguity",
+     "perception_slip"
+    ],
+    "signature": [
+     "marco de manuscrito encontrado",
+     "ambigüedad total entre fantasma y locura",
+     "sintaxis envolvente"
+    ],
+    "avoid": [
+     "aclarar la ambigüedad"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 17.763,
+      "min": 16.424,
+      "max": 19.103,
+      "sd": 2.679
+     },
+     "longSentencePct": {
+      "mean": 19.675,
+      "min": 16.951,
+      "max": 22.399,
+      "sd": 5.448
+     },
+     "shortSentencePct": {
+      "mean": 29.9,
+      "min": 26.676,
+      "max": 33.123,
+      "sd": 6.447
+     },
+     "sentenceSpread": {
+      "mean": 16.075,
+      "min": 15.349,
+      "max": 16.801,
+      "sd": 1.452
+     },
+     "dialogueShare": {
+      "mean": 0.187,
+      "min": 0.16,
+      "max": 0.214,
+      "sd": 0.054
+     },
+     "adverbPer1000": {
+      "mean": 15.075,
+      "min": 14.395,
+      "max": 15.755,
+      "sd": 1.36
+     },
+     "passivePer1000": {
+      "mean": 4.013,
+      "min": 3.665,
+      "max": 4.361,
+      "sd": 0.695
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.275,
+      "min": 24.771,
+      "max": 25.779,
+      "sd": 1.008
+     },
+     "firstPersonShare": {
+      "mean": 0.63,
+      "min": 0.606,
+      "max": 0.654,
+      "sd": 0.048
+     },
+     "sensoryPer1000": {
+      "mean": 10.813,
+      "min": 10.198,
+      "max": 11.428,
+      "sd": 1.23
+     },
+     "abstractPer1000": {
+      "mean": 18.063,
+      "min": 17.163,
+      "max": 18.963,
+      "sd": 1.8
+     },
+     "avgParagraphWords": {
+      "mean": 51.9,
+      "min": 51.9,
+      "max": 51.9,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 50.6,
+      "min": 50.6,
+      "max": 50.6,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 94.5,
+      "min": 94.5,
+      "max": 94.5,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 2.679,
+     "longSentencePct": 5.448,
+     "shortSentencePct": 6.447,
+     "sentenceSpread": 1.452,
+     "dialogueShare": 0.054,
+     "adverbPer1000": 1.36,
+     "passivePer1000": 0.695,
+     "lexicalDiversityPct": 1.008,
+     "firstPersonShare": 0.048,
+     "sensoryPer1000": 1.23,
+     "abstractPer1000": 1.8
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Henry James",
+      "title": "The Turn of the Screw",
+      "year": "1898",
+      "language": "en",
+      "gutenberg": 209,
+      "wordsInWork": 42277
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "emilybronte",
+   "name": "Emily Brontë",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "gothic_horror": 0.7,
+    "romance_drama": 0.8
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "place_as_character",
+     "inherited_secret",
+     "social_pressure"
+    ],
+    "signature": [
+     "relato dentro del relato con testigo interpuesto",
+     "paisaje y pasión como una sola fuerza",
+     "dos generaciones en espejo"
+    ],
+    "avoid": [
+     "edulcorar la crueldad"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 16.913,
+      "min": 16.198,
+      "max": 17.628,
+      "sd": 1.43
+     },
+     "longSentencePct": {
+      "mean": 13.875,
+      "min": 12.716,
+      "max": 15.034,
+      "sd": 2.319
+     },
+     "shortSentencePct": {
+      "mean": 22.675,
+      "min": 20.872,
+      "max": 24.479,
+      "sd": 3.607
+     },
+     "sentenceSpread": {
+      "mean": 16.013,
+      "min": 15.552,
+      "max": 16.475,
+      "sd": 0.923
+     },
+     "dialogueShare": {
+      "mean": 0.227,
+      "min": 0.195,
+      "max": 0.26,
+      "sd": 0.065
+     },
+     "adverbPer1000": {
+      "mean": 12.9,
+      "min": 11.901,
+      "max": 13.899,
+      "sd": 1.998
+     },
+     "passivePer1000": {
+      "mean": 5.538,
+      "min": 5.227,
+      "max": 5.849,
+      "sd": 0.622
+     },
+     "lexicalDiversityPct": {
+      "mean": 30.738,
+      "min": 29.651,
+      "max": 31.825,
+      "sd": 2.174
+     },
+     "firstPersonShare": {
+      "mean": 0.486,
+      "min": 0.438,
+      "max": 0.534,
+      "sd": 0.097
+     },
+     "sensoryPer1000": {
+      "mean": 13.95,
+      "min": 12.871,
+      "max": 15.028,
+      "sd": 2.157
+     },
+     "abstractPer1000": {
+      "mean": 14.275,
+      "min": 12.541,
+      "max": 16.009,
+      "sd": 3.468
+     },
+     "avgParagraphWords": {
+      "mean": 58.6,
+      "min": 58.6,
+      "max": 58.6,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 22.1,
+      "min": 22.1,
+      "max": 22.1,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 64.7,
+      "min": 64.7,
+      "max": 64.7,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 1.43,
+     "longSentencePct": 2.319,
+     "shortSentencePct": 3.607,
+     "sentenceSpread": 0.923,
+     "dialogueShare": 0.065,
+     "adverbPer1000": 1.998,
+     "passivePer1000": 0.622,
+     "lexicalDiversityPct": 2.174,
+     "firstPersonShare": 0.097,
+     "sensoryPer1000": 2.157,
+     "abstractPer1000": 3.468
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Emily Brontë",
+      "title": "Wuthering Heights",
+      "year": "1847",
+      "language": "en",
+      "gutenberg": 768,
+      "wordsInWork": 115945
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "charlottebronte",
+   "name": "Charlotte Brontë",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "romance_drama": 0.9,
+    "gothic_horror": 0.4
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "interiority",
+     "dialogue_as_duel",
+     "inherited_secret"
+    ],
+    "signature": [
+     "confesión directa al lector",
+     "secreto en el ático",
+     "pasión contenida por la moral"
+    ],
+    "avoid": []
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 18.488,
+      "min": 16.697,
+      "max": 20.279,
+      "sd": 3.583
+     },
+     "longSentencePct": {
+      "mean": 17.725,
+      "min": 13.338,
+      "max": 22.113,
+      "sd": 8.775
+     },
+     "shortSentencePct": {
+      "mean": 23.863,
+      "min": 21.471,
+      "max": 26.255,
+      "sd": 4.785
+     },
+     "sentenceSpread": {
+      "mean": 19.1,
+      "min": 17.086,
+      "max": 21.114,
+      "sd": 4.028
+     },
+     "dialogueShare": {
+      "mean": 0.255,
+      "min": 0.185,
+      "max": 0.325,
+      "sd": 0.14
+     },
+     "adverbPer1000": {
+      "mean": 10.538,
+      "min": 9.689,
+      "max": 11.387,
+      "sd": 1.698
+     },
+     "passivePer1000": {
+      "mean": 7.288,
+      "min": 6.733,
+      "max": 7.843,
+      "sd": 1.11
+     },
+     "lexicalDiversityPct": {
+      "mean": 29.263,
+      "min": 28.699,
+      "max": 29.828,
+      "sd": 1.129
+     },
+     "firstPersonShare": {
+      "mean": 0.676,
+      "min": 0.635,
+      "max": 0.718,
+      "sd": 0.083
+     },
+     "sensoryPer1000": {
+      "mean": 16.263,
+      "min": 13.881,
+      "max": 18.645,
+      "sd": 4.764
+     },
+     "abstractPer1000": {
+      "mean": 15.413,
+      "min": 13.639,
+      "max": 17.188,
+      "sd": 3.549
+     },
+     "avgParagraphWords": {
+      "mean": 45.1,
+      "min": 45.1,
+      "max": 45.1,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 36.9,
+      "min": 36.9,
+      "max": 36.9,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 55.2,
+      "min": 55.2,
+      "max": 55.2,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 3.583,
+     "longSentencePct": 8.775,
+     "shortSentencePct": 4.785,
+     "sentenceSpread": 4.028,
+     "dialogueShare": 0.14,
+     "adverbPer1000": 1.698,
+     "passivePer1000": 1.11,
+     "lexicalDiversityPct": 1.129,
+     "firstPersonShare": 0.083,
+     "sensoryPer1000": 4.764,
+     "abstractPer1000": 3.549
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Charlotte Brontë",
+      "title": "Jane Eyre",
+      "year": "1847",
+      "language": "en",
+      "gutenberg": 1260,
+      "wordsInWork": 185390
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "doyle",
+   "name": "Arthur Conan Doyle",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "mystery": 1.0,
+    "adventure": 0.6,
+    "thriller": 0.5
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "fair_clues",
+     "observer_narrator",
+     "deduction_scene",
+     "red_herring",
+     "closed_circle"
+    ],
+    "signature": [
+     "narrador asombrado (Watson)",
+     "deducción como espectáculo",
+     "caso en un marco de lugar vivido"
+    ],
+    "avoid": [
+     "solución con datos ocultos"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 15.744,
+      "min": 14.56,
+      "max": 17.738,
+      "sd": 1.94
+     },
+     "longSentencePct": {
+      "mean": 11.1,
+      "min": 8.956,
+      "max": 14.585,
+      "sd": 4.03
+     },
+     "shortSentencePct": {
+      "mean": 23.225,
+      "min": 16.352,
+      "max": 29.29,
+      "sd": 5.688
+     },
+     "sentenceSpread": {
+      "mean": 14.156,
+      "min": 12.701,
+      "max": 16.053,
+      "sd": 2.04
+     },
+     "dialogueShare": {
+      "mean": 0.288,
+      "min": 0.23,
+      "max": 0.39,
+      "sd": 0.11
+     },
+     "adverbPer1000": {
+      "mean": 10.282,
+      "min": 9.222,
+      "max": 11.396,
+      "sd": 1.437
+     },
+     "passivePer1000": {
+      "mean": 7.2,
+      "min": 5.341,
+      "max": 8.946,
+      "sd": 2.005
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.6,
+      "min": 24.817,
+      "max": 26.433,
+      "sd": 1.397
+     },
+     "firstPersonShare": {
+      "mean": 0.534,
+      "min": 0.457,
+      "max": 0.601,
+      "sd": 0.119
+     },
+     "sensoryPer1000": {
+      "mean": 14.15,
+      "min": 12.149,
+      "max": 16.989,
+      "sd": 3.99
+     },
+     "abstractPer1000": {
+      "mean": 11.344,
+      "min": 9.156,
+      "max": 13.764,
+      "sd": 1.871
+     },
+     "avgParagraphWords": {
+      "mean": 40.3,
+      "min": 39.6,
+      "max": 41,
+      "sd": 0.7
+     },
+     "shortParagraphPct": {
+      "mean": 43.9,
+      "min": 43.4,
+      "max": 44.4,
+      "sd": 0.5
+     },
+     "paragraphSpread": {
+      "mean": 54.35,
+      "min": 54,
+      "max": 54.7,
+      "sd": 0.35
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 1.94,
+     "longSentencePct": 4.03,
+     "shortSentencePct": 5.688,
+     "sentenceSpread": 2.04,
+     "dialogueShare": 0.11,
+     "adverbPer1000": 1.437,
+     "passivePer1000": 2.005,
+     "lexicalDiversityPct": 1.397,
+     "firstPersonShare": 0.119,
+     "sensoryPer1000": 3.99,
+     "abstractPer1000": 1.871
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 2,
+     "sampleWords": 80000,
+     "windows": 16,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Arthur Conan Doyle",
+      "title": "The Adventures of Sherlock Holmes",
+      "year": "1892",
+      "language": "en",
+      "gutenberg": 1661,
+      "wordsInWork": 104506
+     },
+     {
+      "author": "Arthur Conan Doyle",
+      "title": "The Hound of the Baskervilles",
+      "year": "1902",
+      "language": "en",
+      "gutenberg": 2852,
+      "wordsInWork": 59260
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "hodgson",
+   "name": "William Hope Hodgson",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "cosmic_horror": 0.9,
+    "gothic_horror": 0.6
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "indifferent_cosmos",
+     "deep_time",
+     "the_unnameable"
+    ],
+    "signature": [
+     "manuscrito hallado",
+     "visión de eones",
+     "asedio a una casa"
+    ],
+    "avoid": []
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 17.463,
+      "min": 16.524,
+      "max": 18.402,
+      "sd": 1.879
+     },
+     "longSentencePct": {
+      "mean": 11.15,
+      "min": 9.353,
+      "max": 12.947,
+      "sd": 3.594
+     },
+     "shortSentencePct": {
+      "mean": 12.388,
+      "min": 10.395,
+      "max": 14.381,
+      "sd": 3.986
+     },
+     "sentenceSpread": {
+      "mean": 10.687,
+      "min": 10.041,
+      "max": 11.333,
+      "sd": 1.292
+     },
+     "dialogueShare": {
+      "mean": 0.016,
+      "min": 0.005,
+      "max": 0.027,
+      "sd": 0.021
+     },
+     "adverbPer1000": {
+      "mean": 22.063,
+      "min": 20.809,
+      "max": 23.317,
+      "sd": 2.508
+     },
+     "passivePer1000": {
+      "mean": 5.775,
+      "min": 5.262,
+      "max": 6.288,
+      "sd": 1.027
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.725,
+      "min": 25.274,
+      "max": 26.176,
+      "sd": 0.901
+     },
+     "firstPersonShare": {
+      "mean": 0.851,
+      "min": 0.828,
+      "max": 0.874,
+      "sd": 0.046
+     },
+     "sensoryPer1000": {
+      "mean": 25.188,
+      "min": 22.745,
+      "max": 27.63,
+      "sd": 4.885
+     },
+     "abstractPer1000": {
+      "mean": 12.375,
+      "min": 10.931,
+      "max": 13.819,
+      "sd": 2.888
+     },
+     "avgParagraphWords": {
+      "mean": 63.9,
+      "min": 63.9,
+      "max": 63.9,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 13.4,
+      "min": 13.4,
+      "max": 13.4,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 43.9,
+      "min": 43.9,
+      "max": 43.9,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 1.879,
+     "longSentencePct": 3.594,
+     "shortSentencePct": 3.986,
+     "sentenceSpread": 1.292,
+     "dialogueShare": 0.021,
+     "adverbPer1000": 2.508,
+     "passivePer1000": 1.027,
+     "lexicalDiversityPct": 0.901,
+     "firstPersonShare": 0.046,
+     "sensoryPer1000": 4.885,
+     "abstractPer1000": 2.888
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "William Hope Hodgson",
+      "title": "The House on the Borderland",
+      "year": "1908",
+      "language": "en",
+      "gutenberg": 10002,
+      "wordsInWork": 50928
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "kafka",
+   "name": "Franz Kafka",
+   "languages": [
+    "de",
+    "en"
+   ],
+   "genres": {
+    "absurdist": 1.0,
+    "psychological_horror": 0.6,
+    "magical_realism": 0.5
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "flat_logic",
+     "no_explanation"
+    ],
+    "signature": [
+     "premisa imposible tratada con calma administrativa",
+     "frase larga que razona sin salida",
+     "la familia y la oficina como tribunal"
+    ],
+    "avoid": [
+     "moraleja",
+     "explicación"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 28.85,
+      "min": 25.806,
+      "max": 31.894,
+      "sd": 6.088
+     },
+     "longSentencePct": {
+      "mean": 38.05,
+      "min": 31.636,
+      "max": 44.464,
+      "sd": 12.828
+     },
+     "shortSentencePct": {
+      "mean": 7.7,
+      "min": 5.476,
+      "max": 9.924,
+      "sd": 4.448
+     },
+     "sentenceSpread": {
+      "mean": 20.025,
+      "min": 17.981,
+      "max": 22.069,
+      "sd": 4.087
+     },
+     "dialogueShare": {
+      "mean": 0.053,
+      "min": 0.036,
+      "max": 0.07,
+      "sd": 0.033
+     },
+     "adverbPer1000": {
+      "mean": 19.625,
+      "min": 18.841,
+      "max": 20.409,
+      "sd": 1.567
+     },
+     "passivePer1000": {
+      "mean": 7.1,
+      "min": 6.83,
+      "max": 7.369,
+      "sd": 0.539
+     },
+     "lexicalDiversityPct": {
+      "mean": 22.2,
+      "min": 22.023,
+      "max": 22.377,
+      "sd": 0.354
+     },
+     "firstPersonShare": {
+      "mean": 0.068,
+      "min": 0.029,
+      "max": 0.107,
+      "sd": 0.078
+     },
+     "sensoryPer1000": {
+      "mean": 10.8,
+      "min": 10.363,
+      "max": 11.238,
+      "sd": 0.875
+     },
+     "abstractPer1000": {
+      "mean": 9.55,
+      "min": 8.964,
+      "max": 10.136,
+      "sd": 1.172
+     },
+     "avgParagraphWords": {
+      "mean": 219.4,
+      "min": 219.4,
+      "max": 219.4,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 4,
+      "min": 4,
+      "max": 4,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 166.6,
+      "min": 166.6,
+      "max": 166.6,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 6.088,
+     "longSentencePct": 12.828,
+     "shortSentencePct": 4.448,
+     "sentenceSpread": 4.087,
+     "dialogueShare": 0.033,
+     "adverbPer1000": 1.567,
+     "passivePer1000": 0.539,
+     "lexicalDiversityPct": 0.354,
+     "firstPersonShare": 0.078,
+     "sensoryPer1000": 0.875,
+     "abstractPer1000": 1.172
+    },
+    "confidence": "low",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 20000,
+     "windows": 4,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Franz Kafka",
+      "title": "Metamorphosis",
+      "year": "1915",
+      "language": "en",
+      "gutenberg": 5200,
+      "wordsInWork": 21935
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "melville",
+   "name": "Herman Melville",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "adventure": 0.8,
+    "literary_fiction": 0.8,
+    "fantasy": 0.3
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "goal_and_obstacle",
+     "digression_texture",
+     "vivid_set_pieces"
+    ],
+    "signature": [
+     "digresión enciclopédica como cuerpo",
+     "narrador testigo",
+     "monomanía"
+    ],
+    "avoid": []
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 20.763,
+      "min": 18.505,
+      "max": 23.021,
+      "sd": 4.516
+     },
+     "longSentencePct": {
+      "mean": 22.15,
+      "min": 18.157,
+      "max": 26.142,
+      "sd": 7.985
+     },
+     "shortSentencePct": {
+      "mean": 23.925,
+      "min": 18.324,
+      "max": 29.526,
+      "sd": 11.202
+     },
+     "sentenceSpread": {
+      "mean": 20.6,
+      "min": 18.469,
+      "max": 22.731,
+      "sd": 4.262
+     },
+     "dialogueShare": {
+      "mean": 0.123,
+      "min": 0.091,
+      "max": 0.155,
+      "sd": 0.064
+     },
+     "adverbPer1000": {
+      "mean": 11.863,
+      "min": 10.745,
+      "max": 12.98,
+      "sd": 2.235
+     },
+     "passivePer1000": {
+      "mean": 6.112,
+      "min": 5.119,
+      "max": 7.106,
+      "sd": 1.987
+     },
+     "lexicalDiversityPct": {
+      "mean": 31.463,
+      "min": 30.315,
+      "max": 32.611,
+      "sd": 2.296
+     },
+     "firstPersonShare": {
+      "mean": 0.394,
+      "min": 0.311,
+      "max": 0.477,
+      "sd": 0.165
+     },
+     "sensoryPer1000": {
+      "mean": 15.7,
+      "min": 13.634,
+      "max": 17.766,
+      "sd": 4.132
+     },
+     "abstractPer1000": {
+      "mean": 9.1,
+      "min": 7.773,
+      "max": 10.426,
+      "sd": 2.653
+     },
+     "avgParagraphWords": {
+      "mean": 75.6,
+      "min": 75.6,
+      "max": 75.6,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 25.2,
+      "min": 25.2,
+      "max": 25.2,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 84.5,
+      "min": 84.5,
+      "max": 84.5,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 4.516,
+     "longSentencePct": 7.985,
+     "shortSentencePct": 11.202,
+     "sentenceSpread": 4.262,
+     "dialogueShare": 0.064,
+     "adverbPer1000": 2.235,
+     "passivePer1000": 1.987,
+     "lexicalDiversityPct": 2.296,
+     "firstPersonShare": 0.165,
+     "sensoryPer1000": 4.132,
+     "abstractPer1000": 2.653
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Herman Melville",
+      "title": "Moby Dick",
+      "year": "1851",
+      "language": "en",
+      "gutenberg": 2701,
+      "wordsInWork": 212796
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "dickens",
+   "name": "Charles Dickens",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "romance_drama": 0.7,
+    "literary_fiction": 0.7,
+    "historical": 0.5
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "social_pressure",
+     "image_system",
+     "lived_detail"
+    ],
+    "signature": [
+     "galería de personajes con rasgo exagerado",
+     "ciudad como organismo",
+     "humor y sentimiento mezclados"
+    ],
+    "avoid": [
+     "sentimentalismo sin fricción"
+    ]
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 17.825,
+      "min": 17.356,
+      "max": 18.294,
+      "sd": 0.938
+     },
+     "longSentencePct": {
+      "mean": 16.413,
+      "min": 15.391,
+      "max": 17.435,
+      "sd": 2.044
+     },
+     "shortSentencePct": {
+      "mean": 26.463,
+      "min": 25.081,
+      "max": 27.845,
+      "sd": 2.764
+     },
+     "sentenceSpread": {
+      "mean": 18.213,
+      "min": 17.788,
+      "max": 18.639,
+      "sd": 0.851
+     },
+     "dialogueShare": {
+      "mean": 0.221,
+      "min": 0.195,
+      "max": 0.247,
+      "sd": 0.053
+     },
+     "adverbPer1000": {
+      "mean": 10.188,
+      "min": 8.881,
+      "max": 11.495,
+      "sd": 2.614
+     },
+     "passivePer1000": {
+      "mean": 5.663,
+      "min": 4.791,
+      "max": 6.535,
+      "sd": 1.744
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.1,
+      "min": 24.46,
+      "max": 25.741,
+      "sd": 1.281
+     },
+     "firstPersonShare": {
+      "mean": 0.638,
+      "min": 0.607,
+      "max": 0.669,
+      "sd": 0.062
+     },
+     "sensoryPer1000": {
+      "mean": 13.75,
+      "min": 12.251,
+      "max": 15.249,
+      "sd": 2.999
+     },
+     "abstractPer1000": {
+      "mean": 11.863,
+      "min": 10.873,
+      "max": 12.853,
+      "sd": 1.98
+     },
+     "avgParagraphWords": {
+      "mean": 47.1,
+      "min": 47.1,
+      "max": 47.1,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 33.5,
+      "min": 33.5,
+      "max": 33.5,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 51.7,
+      "min": 51.7,
+      "max": 51.7,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 0.938,
+     "longSentencePct": 2.044,
+     "shortSentencePct": 2.764,
+     "sentenceSpread": 0.851,
+     "dialogueShare": 0.053,
+     "adverbPer1000": 2.614,
+     "passivePer1000": 1.744,
+     "lexicalDiversityPct": 1.281,
+     "firstPersonShare": 0.062,
+     "sensoryPer1000": 2.999,
+     "abstractPer1000": 1.98
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Charles Dickens",
+      "title": "Great Expectations",
+      "year": "1861",
+      "language": "en",
+      "gutenberg": 1400,
+      "wordsInWork": 184478
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "austen",
+   "name": "Jane Austen",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "romance_drama": 1.0,
+    "literary_fiction": 0.7
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "dialogue_as_duel",
+     "free_indirect",
+     "misread_signs",
+     "social_pressure",
+     "earned_union"
+    ],
+    "signature": [
+     "estilo indirecto libre",
+     "ironía del narrador",
+     "diálogo que revela la clase"
+    ],
+    "avoid": []
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 17.275,
+      "min": 16.563,
+      "max": 17.986,
+      "sd": 1.423
+     },
+     "longSentencePct": {
+      "mean": 14.8,
+      "min": 12.772,
+      "max": 16.828,
+      "sd": 4.056
+     },
+     "shortSentencePct": {
+      "mean": 20.613,
+      "min": 19.853,
+      "max": 21.373,
+      "sd": 1.52
+     },
+     "sentenceSpread": {
+      "mean": 17.375,
+      "min": 16.253,
+      "max": 18.497,
+      "sd": 2.245
+     },
+     "dialogueShare": {
+      "mean": 0.264,
+      "min": 0.224,
+      "max": 0.304,
+      "sd": 0.08
+     },
+     "adverbPer1000": {
+      "mean": 13.875,
+      "min": 12.854,
+      "max": 14.896,
+      "sd": 2.042
+     },
+     "passivePer1000": {
+      "mean": 9.975,
+      "min": 8.785,
+      "max": 11.165,
+      "sd": 2.38
+     },
+     "lexicalDiversityPct": {
+      "mean": 24.888,
+      "min": 24.413,
+      "max": 25.364,
+      "sd": 0.951
+     },
+     "firstPersonShare": {
+      "mean": 0.342,
+      "min": 0.307,
+      "max": 0.377,
+      "sd": 0.07
+     },
+     "sensoryPer1000": {
+      "mean": 5.3,
+      "min": 4.818,
+      "max": 5.782,
+      "sd": 0.964
+     },
+     "abstractPer1000": {
+      "mean": 22.588,
+      "min": 21.688,
+      "max": 23.489,
+      "sd": 1.801
+     },
+     "avgParagraphWords": {
+      "mean": 50.8,
+      "min": 50.8,
+      "max": 50.8,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 33.5,
+      "min": 33.5,
+      "max": 33.5,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 85.4,
+      "min": 85.4,
+      "max": 85.4,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 1.423,
+     "longSentencePct": 4.056,
+     "shortSentencePct": 1.52,
+     "sentenceSpread": 2.245,
+     "dialogueShare": 0.08,
+     "adverbPer1000": 2.042,
+     "passivePer1000": 2.38,
+     "lexicalDiversityPct": 0.951,
+     "firstPersonShare": 0.07,
+     "sensoryPer1000": 0.964,
+     "abstractPer1000": 1.801
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Jane Austen",
+      "title": "Pride and Prejudice",
+      "year": "1813",
+      "language": "en",
+      "gutenberg": 1342,
+      "wordsInWork": 127360
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "cervantes",
+   "name": "Miguel de Cervantes",
+   "languages": [
+    "es"
+   ],
+   "genres": {
+    "adventure": 0.8,
+    "historical": 0.7,
+    "literary_fiction": 0.8,
+    "magical_realism": 0.3
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "goal_and_obstacle",
+     "dialogue_as_duel",
+     "real_and_invented"
+    ],
+    "signature": [
+     "metaficción",
+     "diálogo como motor",
+     "parodia de género con ternura"
+    ],
+    "avoid": []
+   },
+   "measured": {
+    "source": "measured",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 42.075,
+      "min": 39.239,
+      "max": 44.911,
+      "sd": 5.672
+     },
+     "longSentencePct": {
+      "mean": 55.113,
+      "min": 50.781,
+      "max": 59.445,
+      "sd": 8.665
+     },
+     "shortSentencePct": {
+      "mean": 8.388,
+      "min": 6.072,
+      "max": 10.704,
+      "sd": 4.633
+     },
+     "sentenceSpread": {
+      "mean": 32.55,
+      "min": 30.37,
+      "max": 34.729,
+      "sd": 4.359
+     },
+     "dialogueShare": {
+      "mean": 0.004,
+      "min": -0.0,
+      "max": 0.009,
+      "sd": 0.009
+     },
+     "adverbPer1000": {
+      "mean": 2.5,
+      "min": 1.948,
+      "max": 3.053,
+      "sd": 1.105
+     },
+     "passivePer1000": {
+      "mean": 2.375,
+      "min": 2.013,
+      "max": 2.737,
+      "sd": 0.724
+     },
+     "lexicalDiversityPct": {
+      "mean": 28.938,
+      "min": 28.294,
+      "max": 29.582,
+      "sd": 1.288
+     },
+     "firstPersonShare": {
+      "mean": 0.521,
+      "min": 0.451,
+      "max": 0.591,
+      "sd": 0.14
+     },
+     "sensoryPer1000": {
+      "mean": 4.613,
+      "min": 3.937,
+      "max": 5.289,
+      "sd": 1.352
+     },
+     "abstractPer1000": {
+      "mean": 9.613,
+      "min": 8.002,
+      "max": 11.224,
+      "sd": 3.223
+     },
+     "avgParagraphWords": {
+      "mean": 72.5,
+      "min": 72.5,
+      "max": 72.5,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 19.3,
+      "min": 19.3,
+      "max": 19.3,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 97.7,
+      "min": 97.7,
+      "max": 97.7,
+      "sd": 0
+     }
+    },
+    "windowSpread": {
+     "avgSentenceWords": 5.672,
+     "longSentencePct": 8.665,
+     "shortSentencePct": 4.633,
+     "sentenceSpread": 4.359,
+     "dialogueShare": 0.009,
+     "adverbPer1000": 1.105,
+     "passivePer1000": 0.724,
+     "lexicalDiversityPct": 1.288,
+     "firstPersonShare": 0.14,
+     "sensoryPer1000": 1.352,
+     "abstractPer1000": 3.223
+    },
+    "confidence": "medium",
+    "last_updated": "2026-10-24",
+    "sample": {
+     "works": 1,
+     "sampleWords": 40000,
+     "windows": 8,
+     "windowWords": 5000
+    },
+    "source_texts": [
+     {
+      "author": "Miguel de Cervantes",
+      "title": "Don Quijote",
+      "year": "1605",
+      "language": "es",
+      "gutenberg": 2000,
+      "wordsInWork": 386614
+     }
+    ]
+   },
+   "proxy": null
+  },
+  {
+   "id": "jackson",
+   "name": "Shirley Jackson",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "gothic_horror": 0.8,
+    "psychological_horror": 0.9
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "place_as_character",
+     "ambiguity",
+     "unreliable_witness"
+    ],
+    "signature": [
+     "casa que ya es del personaje",
+     "normalidad doméstica que se tuerce",
+     "narrador que desea pertenecer"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": {
+    "source": "proxy",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 17.508,
+      "min": 13.131,
+      "max": 21.885,
+      "sd": 0
+     },
+     "longSentencePct": {
+      "mean": 17.935,
+      "min": 13.451,
+      "max": 22.419,
+      "sd": 0
+     },
+     "shortSentencePct": {
+      "mean": 27.732,
+      "min": 20.799,
+      "max": 34.666,
+      "sd": 0
+     },
+     "sentenceSpread": {
+      "mean": 16.056,
+      "min": 12.042,
+      "max": 20.07,
+      "sd": 0
+     },
+     "dialogueShare": {
+      "mean": 0.199,
+      "min": 0.149,
+      "max": 0.249,
+      "sd": 0
+     },
+     "adverbPer1000": {
+      "mean": 14.422,
+      "min": 10.817,
+      "max": 18.028,
+      "sd": 0
+     },
+     "passivePer1000": {
+      "mean": 4.47,
+      "min": 3.353,
+      "max": 5.588,
+      "sd": 0
+     },
+     "lexicalDiversityPct": {
+      "mean": 26.914,
+      "min": 20.185,
+      "max": 33.642,
+      "sd": 0
+     },
+     "firstPersonShare": {
+      "mean": 0.587,
+      "min": 0.44,
+      "max": 0.734,
+      "sd": 0
+     },
+     "sensoryPer1000": {
+      "mean": 11.754,
+      "min": 8.816,
+      "max": 14.693,
+      "sd": 0
+     },
+     "abstractPer1000": {
+      "mean": 16.927,
+      "min": 12.695,
+      "max": 21.158,
+      "sd": 0
+     },
+     "avgParagraphWords": {
+      "mean": 53.91,
+      "min": 40.432,
+      "max": 67.387,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 42.05,
+      "min": 31.538,
+      "max": 52.563,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 85.56,
+      "min": 64.17,
+      "max": 106.95,
+      "sd": 0
+     }
+    },
+    "confidence": "low",
+    "estimated_from": [
+     {
+      "author": "james",
+      "weight": 0.7
+     },
+     {
+      "author": "emilybronte",
+      "weight": 0.3
+     }
+    ],
+    "note": "psychological ghost prose: closest measured analogues",
+    "last_updated": "2026-10-24"
+   }
+  },
+  {
+   "id": "king",
+   "name": "Stephen King",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "psychological_horror": 0.6,
+    "thriller": 0.6,
+    "fantasy": 0.4
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "dread_by_accumulation",
+     "chapter_hooks",
+     "lived_detail"
+    ],
+    "signature": [
+     "pueblo como coro",
+     "lo ordinario de marca y detalle",
+     "el monstruo como metáfora del trauma"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": null
+  },
+  {
+   "id": "garciamarquez",
+   "name": "Gabriel García Márquez",
+   "languages": [
+    "es"
+   ],
+   "genres": {
+    "magical_realism": 1.0,
+    "historical": 0.6
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "flat_marvel",
+     "generational_time",
+     "collective_voice",
+     "political_undertow"
+    ],
+    "signature": [
+     "primera frase que comprime el tiempo",
+     "prodigio dicho con calma",
+     "repetición de nombres con variación"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": null
+  },
+  {
+   "id": "borges",
+   "name": "Jorge Luis Borges",
+   "languages": [
+    "es"
+   ],
+   "genres": {
+    "literary_fiction": 0.8,
+    "fantasy": 0.6,
+    "mystery": 0.5
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "gradual_revelation",
+     "forbidden_knowledge",
+     "image_system"
+    ],
+    "signature": [
+     "reseña de un libro que no existe",
+     "laberinto y espejo",
+     "erudición como ficción"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": {
+    "source": "proxy",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 26.55,
+      "min": 19.913,
+      "max": 33.188,
+      "sd": 0
+     },
+     "longSentencePct": {
+      "mean": 32.359,
+      "min": 24.27,
+      "max": 40.449,
+      "sd": 0
+     },
+     "shortSentencePct": {
+      "mean": 7.906,
+      "min": 5.93,
+      "max": 9.883,
+      "sd": 0
+     },
+     "sentenceSpread": {
+      "mean": 19.4,
+      "min": 14.55,
+      "max": 24.25,
+      "sd": 0
+     },
+     "dialogueShare": {
+      "mean": 0.046,
+      "min": 0.035,
+      "max": 0.058,
+      "sd": 0
+     },
+     "adverbPer1000": {
+      "mean": 17.985,
+      "min": 13.488,
+      "max": 22.481,
+      "sd": 0
+     },
+     "passivePer1000": {
+      "mean": 8.831,
+      "min": 6.623,
+      "max": 11.039,
+      "sd": 0
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.847,
+      "min": 19.385,
+      "max": 32.309,
+      "sd": 0
+     },
+     "firstPersonShare": {
+      "mean": 0.321,
+      "min": 0.241,
+      "max": 0.401,
+      "sd": 0
+     },
+     "sensoryPer1000": {
+      "mean": 11.894,
+      "min": 8.921,
+      "max": 14.867,
+      "sd": 0
+     },
+     "abstractPer1000": {
+      "mean": 17.875,
+      "min": 13.406,
+      "max": 22.344,
+      "sd": 0
+     },
+     "avgParagraphWords": {
+      "mean": 160.475,
+      "min": 120.356,
+      "max": 200.594,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 12.85,
+      "min": 9.637,
+      "max": 16.062,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 137.95,
+      "min": 103.462,
+      "max": 172.438,
+      "sd": 0
+     }
+    },
+    "confidence": "low",
+    "estimated_from": [
+     {
+      "author": "kafka",
+      "weight": 0.5
+     },
+     {
+      "author": "poe",
+      "weight": 0.5
+     }
+    ],
+    "note": "long precise sentences, fantastical premise: Kafka and Poe as analogues",
+    "last_updated": "2026-10-24"
+   }
+  },
+  {
+   "id": "cortazar",
+   "name": "Julio Cortázar",
+   "languages": [
+    "es"
+   ],
+   "genres": {
+    "magical_realism": 0.6,
+    "psychological_horror": 0.6,
+    "literary_fiction": 0.8
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "perception_slip",
+     "ambiguity",
+     "image_system"
+    ],
+    "signature": [
+     "irrupción de lo fantástico en lo doméstico",
+     "ruptura de la persona narrativa",
+     "juego de estructura"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": {
+    "source": "proxy",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 28.85,
+      "min": 21.638,
+      "max": 36.062,
+      "sd": 0
+     },
+     "longSentencePct": {
+      "mean": 38.05,
+      "min": 28.537,
+      "max": 47.562,
+      "sd": 0
+     },
+     "shortSentencePct": {
+      "mean": 7.7,
+      "min": 5.775,
+      "max": 9.625,
+      "sd": 0
+     },
+     "sentenceSpread": {
+      "mean": 20.025,
+      "min": 15.019,
+      "max": 25.031,
+      "sd": 0
+     },
+     "dialogueShare": {
+      "mean": 0.053,
+      "min": 0.04,
+      "max": 0.066,
+      "sd": 0
+     },
+     "adverbPer1000": {
+      "mean": 19.625,
+      "min": 14.719,
+      "max": 24.531,
+      "sd": 0
+     },
+     "passivePer1000": {
+      "mean": 7.1,
+      "min": 5.325,
+      "max": 8.875,
+      "sd": 0
+     },
+     "lexicalDiversityPct": {
+      "mean": 22.2,
+      "min": 16.65,
+      "max": 27.75,
+      "sd": 0
+     },
+     "firstPersonShare": {
+      "mean": 0.068,
+      "min": 0.051,
+      "max": 0.085,
+      "sd": 0
+     },
+     "sensoryPer1000": {
+      "mean": 10.8,
+      "min": 8.1,
+      "max": 13.5,
+      "sd": 0
+     },
+     "abstractPer1000": {
+      "mean": 9.55,
+      "min": 7.163,
+      "max": 11.938,
+      "sd": 0
+     },
+     "avgParagraphWords": {
+      "mean": 219.4,
+      "min": 164.55,
+      "max": 274.25,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 4.0,
+      "min": 3.0,
+      "max": 5.0,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 166.6,
+      "min": 124.95,
+      "max": 208.25,
+      "sd": 0
+     }
+    },
+    "confidence": "low",
+    "estimated_from": [
+     {
+      "author": "kafka",
+      "weight": 1.0
+     }
+    ],
+    "note": "domestic fantastic: Kafka as a rough analogue",
+    "last_updated": "2026-10-24"
+   }
+  },
+  {
+   "id": "perezreverte",
+   "name": "Arturo Pérez-Reverte",
+   "languages": [
+    "es"
+   ],
+   "genres": {
+    "historical": 0.9,
+    "adventure": 0.8,
+    "thriller": 0.6
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "lived_detail",
+     "private_in_public",
+     "goal_and_obstacle"
+    ],
+    "signature": [
+     "diálogo seco y cínico",
+     "erudición al servicio de la acción",
+     "oficio y código de honor"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": null
+  },
+  {
+   "id": "zafon",
+   "name": "Carlos Ruiz Zafón",
+   "languages": [
+    "es"
+   ],
+   "genres": {
+    "gothic_horror": 0.8,
+    "mystery": 0.7,
+    "historical": 0.6
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "place_as_character",
+     "inherited_secret",
+     "dread_by_accumulation"
+    ],
+    "signature": [
+     "ciudad gótica",
+     "libro dentro del libro",
+     "narrador que recuerda"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": {
+    "source": "proxy",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 17.763,
+      "min": 13.322,
+      "max": 22.204,
+      "sd": 0
+     },
+     "longSentencePct": {
+      "mean": 14.381,
+      "min": 10.786,
+      "max": 17.976,
+      "sd": 0
+     },
+     "shortSentencePct": {
+      "mean": 18.625,
+      "min": 13.969,
+      "max": 23.281,
+      "sd": 0
+     },
+     "sentenceSpread": {
+      "mean": 15.088,
+      "min": 11.316,
+      "max": 18.86,
+      "sd": 0
+     },
+     "dialogueShare": {
+      "mean": 0.187,
+      "min": 0.14,
+      "max": 0.234,
+      "sd": 0
+     },
+     "adverbPer1000": {
+      "mean": 11.532,
+      "min": 8.649,
+      "max": 14.414,
+      "sd": 0
+     },
+     "passivePer1000": {
+      "mean": 5.544,
+      "min": 4.158,
+      "max": 6.93,
+      "sd": 0
+     },
+     "lexicalDiversityPct": {
+      "mean": 27.644,
+      "min": 20.733,
+      "max": 34.555,
+      "sd": 0
+     },
+     "firstPersonShare": {
+      "mean": 0.511,
+      "min": 0.383,
+      "max": 0.639,
+      "sd": 0
+     },
+     "sensoryPer1000": {
+      "mean": 13.831,
+      "min": 10.374,
+      "max": 17.289,
+      "sd": 0
+     },
+     "abstractPer1000": {
+      "mean": 11.288,
+      "min": 8.466,
+      "max": 14.109,
+      "sd": 0
+     },
+     "avgParagraphWords": {
+      "mean": 66.15,
+      "min": 49.613,
+      "max": 82.688,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 27.8,
+      "min": 20.85,
+      "max": 34.75,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 80.95,
+      "min": 60.713,
+      "max": 101.188,
+      "sd": 0
+     }
+    },
+    "confidence": "low",
+    "estimated_from": [
+     {
+      "author": "stoker",
+      "weight": 0.5
+     },
+     {
+      "author": "emilybronte",
+      "weight": 0.5
+     }
+    ],
+    "note": "gothic narrative with mystery: Stoker and Brontë as analogues",
+    "last_updated": "2026-10-24"
+   }
+  },
+  {
+   "id": "eco",
+   "name": "Umberto Eco",
+   "languages": [
+    "it",
+    "es"
+   ],
+   "genres": {
+    "mystery": 0.8,
+    "historical": 0.9
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "fair_clues",
+     "real_and_invented",
+     "lived_detail"
+    ],
+    "signature": [
+     "biblioteca como laberinto",
+     "semiótica como pista",
+     "erudición convertida en trama"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": {
+    "source": "proxy",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 18.254,
+      "min": 13.69,
+      "max": 22.817,
+      "sd": 0
+     },
+     "longSentencePct": {
+      "mean": 16.625,
+      "min": 12.469,
+      "max": 20.781,
+      "sd": 0
+     },
+     "shortSentencePct": {
+      "mean": 23.575,
+      "min": 17.681,
+      "max": 29.469,
+      "sd": 0
+     },
+     "sentenceSpread": {
+      "mean": 17.378,
+      "min": 13.034,
+      "max": 21.723,
+      "sd": 0
+     },
+     "dialogueShare": {
+      "mean": 0.205,
+      "min": 0.154,
+      "max": 0.257,
+      "sd": 0
+     },
+     "adverbPer1000": {
+      "mean": 11.072,
+      "min": 8.304,
+      "max": 13.841,
+      "sd": 0
+     },
+     "passivePer1000": {
+      "mean": 6.656,
+      "min": 4.992,
+      "max": 8.32,
+      "sd": 0
+     },
+     "lexicalDiversityPct": {
+      "mean": 28.532,
+      "min": 21.399,
+      "max": 35.664,
+      "sd": 0
+     },
+     "firstPersonShare": {
+      "mean": 0.464,
+      "min": 0.348,
+      "max": 0.58,
+      "sd": 0
+     },
+     "sensoryPer1000": {
+      "mean": 14.925,
+      "min": 11.194,
+      "max": 18.656,
+      "sd": 0
+     },
+     "abstractPer1000": {
+      "mean": 10.222,
+      "min": 7.666,
+      "max": 12.777,
+      "sd": 0
+     },
+     "avgParagraphWords": {
+      "mean": 57.95,
+      "min": 43.462,
+      "max": 72.438,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 34.55,
+      "min": 25.912,
+      "max": 43.188,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 69.425,
+      "min": 52.069,
+      "max": 86.781,
+      "sd": 0
+     }
+    },
+    "confidence": "low",
+    "estimated_from": [
+     {
+      "author": "melville",
+      "weight": 0.5
+     },
+     {
+      "author": "doyle",
+      "weight": 0.5
+     }
+    ],
+    "note": "erudite digression plus detective plot: Melville and Doyle as analogues",
+    "last_updated": "2026-10-24"
+   }
+  },
+  {
+   "id": "tolkien",
+   "name": "J. R. R. Tolkien",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "fantasy": 1.0,
+    "adventure": 0.8
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "mythic_depth",
+     "costly_magic",
+     "journey_structure",
+     "place_names"
+    ],
+    "signature": [
+     "canciones y genealogías como hondura",
+     "toponimia con historia",
+     "la corrupción del poder"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": null
+  },
+  {
+   "id": "leguin",
+   "name": "Ursula K. Le Guin",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "fantasy": 0.8,
+    "science_fiction": 0.9
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "novum",
+     "worldbuilding_by_friction",
+     "human_stakes"
+    ],
+    "signature": [
+     "antropología imaginaria",
+     "lenguaje como mundo",
+     "equilibrio y coste"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": null
+  },
+  {
+   "id": "dick",
+   "name": "Philip K. Dick",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "science_fiction": 0.9,
+    "psychological_horror": 0.5
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "novum",
+     "perception_slip",
+     "human_stakes"
+    ],
+    "signature": [
+     "realidad que se desmorona",
+     "el hombre corriente ante lo inverosímil",
+     "paranoia sostenida"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": null
+  },
+  {
+   "id": "christie",
+   "name": "Agatha Christie",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "mystery": 1.0
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "fair_clues",
+     "closed_circle",
+     "red_herring",
+     "deduction_scene"
+    ],
+    "signature": [
+     "sospechosos limitados",
+     "la clave en lo trivial",
+     "revelación en reunión"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": {
+    "source": "proxy",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 15.744,
+      "min": 11.808,
+      "max": 19.68,
+      "sd": 0
+     },
+     "longSentencePct": {
+      "mean": 11.1,
+      "min": 8.325,
+      "max": 13.875,
+      "sd": 0
+     },
+     "shortSentencePct": {
+      "mean": 23.225,
+      "min": 17.419,
+      "max": 29.031,
+      "sd": 0
+     },
+     "sentenceSpread": {
+      "mean": 14.156,
+      "min": 10.617,
+      "max": 17.695,
+      "sd": 0
+     },
+     "dialogueShare": {
+      "mean": 0.288,
+      "min": 0.216,
+      "max": 0.36,
+      "sd": 0
+     },
+     "adverbPer1000": {
+      "mean": 10.282,
+      "min": 7.712,
+      "max": 12.852,
+      "sd": 0
+     },
+     "passivePer1000": {
+      "mean": 7.2,
+      "min": 5.4,
+      "max": 9.0,
+      "sd": 0
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.6,
+      "min": 19.2,
+      "max": 32.0,
+      "sd": 0
+     },
+     "firstPersonShare": {
+      "mean": 0.534,
+      "min": 0.401,
+      "max": 0.667,
+      "sd": 0
+     },
+     "sensoryPer1000": {
+      "mean": 14.15,
+      "min": 10.613,
+      "max": 17.688,
+      "sd": 0
+     },
+     "abstractPer1000": {
+      "mean": 11.344,
+      "min": 8.508,
+      "max": 14.18,
+      "sd": 0
+     },
+     "avgParagraphWords": {
+      "mean": 40.3,
+      "min": 30.225,
+      "max": 50.375,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 43.9,
+      "min": 32.925,
+      "max": 54.875,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 54.35,
+      "min": 40.763,
+      "max": 67.938,
+      "sd": 0
+     }
+    },
+    "confidence": "low",
+    "estimated_from": [
+     {
+      "author": "doyle",
+      "weight": 1.0
+     }
+    ],
+    "note": "classic detective prose: closest measured analogue",
+    "last_updated": "2026-10-24"
+   }
+  },
+  {
+   "id": "chandler",
+   "name": "Raymond Chandler",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "mystery": 0.8,
+    "thriller": 0.6
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "information_gap",
+     "observer_narrator"
+    ],
+    "signature": [
+     "símil seco",
+     "ciudad como tono",
+     "detective moral"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": {
+    "source": "proxy",
+    "profile": {
+     "avgSentenceWords": {
+      "mean": 15.744,
+      "min": 11.808,
+      "max": 19.68,
+      "sd": 0
+     },
+     "longSentencePct": {
+      "mean": 11.1,
+      "min": 8.325,
+      "max": 13.875,
+      "sd": 0
+     },
+     "shortSentencePct": {
+      "mean": 23.225,
+      "min": 17.419,
+      "max": 29.031,
+      "sd": 0
+     },
+     "sentenceSpread": {
+      "mean": 14.156,
+      "min": 10.617,
+      "max": 17.695,
+      "sd": 0
+     },
+     "dialogueShare": {
+      "mean": 0.288,
+      "min": 0.216,
+      "max": 0.36,
+      "sd": 0
+     },
+     "adverbPer1000": {
+      "mean": 10.282,
+      "min": 7.712,
+      "max": 12.852,
+      "sd": 0
+     },
+     "passivePer1000": {
+      "mean": 7.2,
+      "min": 5.4,
+      "max": 9.0,
+      "sd": 0
+     },
+     "lexicalDiversityPct": {
+      "mean": 25.6,
+      "min": 19.2,
+      "max": 32.0,
+      "sd": 0
+     },
+     "firstPersonShare": {
+      "mean": 0.534,
+      "min": 0.401,
+      "max": 0.667,
+      "sd": 0
+     },
+     "sensoryPer1000": {
+      "mean": 14.15,
+      "min": 10.613,
+      "max": 17.688,
+      "sd": 0
+     },
+     "abstractPer1000": {
+      "mean": 11.344,
+      "min": 8.508,
+      "max": 14.18,
+      "sd": 0
+     },
+     "avgParagraphWords": {
+      "mean": 40.3,
+      "min": 30.225,
+      "max": 50.375,
+      "sd": 0
+     },
+     "shortParagraphPct": {
+      "mean": 43.9,
+      "min": 32.925,
+      "max": 54.875,
+      "sd": 0
+     },
+     "paragraphSpread": {
+      "mean": 54.35,
+      "min": 40.763,
+      "max": 67.938,
+      "sd": 0
+     }
+    },
+    "confidence": "low",
+    "estimated_from": [
+     {
+      "author": "doyle",
+      "weight": 1.0
+     }
+    ],
+    "note": "detective prose with more dialogue and first person than the analogue: read as a floor, not a target",
+    "last_updated": "2026-10-24"
+   }
+  },
+  {
+   "id": "mccarthy",
+   "name": "Cormac McCarthy",
+   "languages": [
+    "en"
+   ],
+   "genres": {
+    "literary_fiction": 0.8,
+    "adventure": 0.5,
+    "psychological_horror": 0.4
+   },
+   "editorial": {
+    "source": "editorial",
+    "mechanics": [
+     "interiority",
+     "vivid_set_pieces",
+     "image_system"
+    ],
+    "signature": [
+     "sin comillas, polisíndeton",
+     "paisaje como sentencia",
+     "violencia sin comentario"
+    ],
+    "avoid": []
+   },
+   "measured": null,
+   "proxy": null
+  }
+ ]
+}

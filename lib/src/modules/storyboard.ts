@@ -1,0 +1,27 @@
+/** Filmlink · storyboard — generated barrel, do not edit by hand. */
+export { expectedMinFrames, auditCoverage } from '../storyboard/coverage-audit';
+export type { GapSeverity, SceneCoverage, CoverageReport } from '../storyboard/coverage-audit';
+export { engineHints } from '../storyboard/engine-hints';
+export type { SceneHint } from '../storyboard/engine-hints';
+export { fillGaps } from '../storyboard/fill-gaps';
+export { generateColoredScriptPdf } from '../storyboard/generate-colored-script-pdf';
+export type { ColoredScriptOptions } from '../storyboard/generate-colored-script-pdf';
+export { generateStoryboardPdf } from '../storyboard/generate-storyboard-pdf';
+export { CINEMATIC_GRAMMAR, repairPlan, checkAndRepair } from '../storyboard/plan-repair';
+export { buildBible, bibleForPlanner, bibleForImage, stripHidden, orderPlan, validatePlan } from '../storyboard/production-bible';
+export type { Bible, PlanIssue } from '../storyboard/production-bible';
+export { frameBudget, analyzeScene, languageNameFor } from '../storyboard/scene-analyzer';
+export type { SceneWeights, AnalyzedScene } from '../storyboard/scene-analyzer';
+export { isSlugline, splitScenes, splitLongScene } from '../storyboard/scene-splitter';
+export type { RawScene } from '../storyboard/scene-splitter';
+export { measureScript, BASE_PRICE, BASE_PAGES, PRICE_PER_EXTRA_PAGE, MAX_PRICE, priceForPages } from '../storyboard/script-length';
+export type { ScriptLength } from '../storyboard/script-length';
+export { ELEMENT_COLOR, ELEMENT_LABEL, parseScript, statsFor, taggedText } from '../storyboard/script-parser';
+export type { ElementType, ScriptElement, ScriptStats } from '../storyboard/script-parser';
+export { extractBreakdown, extractShots } from '../storyboard/script-to-shots';
+export type { ExtractShotsOptions, ShotBreakdown } from '../storyboard/script-to-shots';
+export { framePrompt, renderStoryboardFrames } from '../storyboard/storyboard-frames';
+export type { StoryboardFrame } from '../storyboard/storyboard-frames';
+export { generateStoryboardFromScript } from '../storyboard/storyboard-generator';
+export type { StoryboardResult } from '../storyboard/storyboard-generator';
+export type { Shot, StoryboardOptions } from '../storyboard/storyboard-types';

@@ -1,0 +1,25 @@
+/** Filmlink · utils — generated barrel, do not edit by hand. */
+export { analyzeAndMatchStyleImages, analyzeStyleImages } from '../utils/analyze-style-images';
+export type { DeepImageAnalysis, LiteraryMatchData, ScoredImageAnalysis, StyleSynthesis, DeepStyleSynthesis } from '../utils/analyze-style-images';
+export { structureBookOffline, structureBook } from '../utils/book-structure';
+export type { BookChapter, StructuredBook } from '../utils/book-structure';
+export { detectLanguage } from '../utils/detect-language';
+export { buildDocumentMap, spansOf, linesBy, densestSections, silentSections, mapSummary } from '../utils/document-map';
+export type { Category, Span, SectionMap, DocumentMap } from '../utils/document-map';
+export { xrayDocument } from '../utils/document-xray';
+export type { XrayChapter, DocumentXray } from '../utils/document-xray';
+export { wordCharge, scoreSection, emotionArc, arcSparkline } from '../utils/emotion-arc';
+export type { EmotionPoint, EmotionArc, SectionScore } from '../utils/emotion-arc';
+export { ensureJpeg } from '../utils/ensure-jpeg';
+export { extractTextFromFile } from '../utils/extract-text';
+export { parseJSON, parseJSONComplete } from '../utils/parse-json';
+export { PROSE_COLOR, PROSE_LABEL, parseProse, weighProse, taggedProse } from '../utils/prose-parser';
+export type { ProseElementType, ProseElement, ProseWeights } from '../utils/prose-parser';
+export { NON_STORY, splitSentences, classifySentence, catalogText, refineNarrationWithAI, storyTextOnly } from '../utils/sentence-catalog';
+export type { SentenceCategory, SentenceSpan, SentenceCatalog, ClassifyContext } from '../utils/sentence-catalog';
+export { detectForm, tagForPrompt } from '../utils/tagged-input';
+export type { DocumentForm, TaggedInput } from '../utils/tagged-input';
+export { countSyllables, readability, keyPhrases, topicClusters, extractiveSummary } from '../utils/text-metrics';
+export type { Readability, KeyPhrase, Topic } from '../utils/text-metrics';
+export { zipStore } from '../utils/zip';
+export type { ZipEntry } from '../utils/zip';
