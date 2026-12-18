@@ -6,7 +6,7 @@
 	--vp-c-brand-soft: rgba(17, 17, 19, 0.08);
 	--vp-home-hero-name-color: transparent;
 	--vp-home-hero-name-background: linear-gradient(120deg, #0b0b0c 30%, #6b7280);
-	--vp-home-hero-image-background-image: linear-gradient(-45deg, #5b6478 15%, #9aa3b8 45%, #dfe3ec 85%);
+	--vp-home-hero-image-background-image: linear-gradient(-45deg, #cfcfcf 15%, #e6e6e6 45%, #ffffff 85%);
 	--vp-home-hero-image-filter: blur(48px);
 	--vp-button-brand-bg: #111113;
 	--vp-button-brand-hover-bg: #2b2b30;
@@ -19,7 +19,7 @@
 	--vp-c-brand-3: #e6e6ea;
 	--vp-c-brand-soft: rgba(242, 242, 244, 0.12);
 	--vp-home-hero-name-background: linear-gradient(120deg, #ffffff 30%, #9ca3af);
-	--vp-home-hero-image-background-image: linear-gradient(-45deg, #4b5263 20%, #8a91a3 50%, #d7dae2 80%);
+	--vp-home-hero-image-background-image: linear-gradient(-45deg, #5a5a5a 20%, #a3a3a3 50%, #f2f2f2 80%);
 	--vp-button-brand-bg: #f2f2f4;
 	--vp-button-brand-text: #0b0b0c;
 	--vp-button-brand-hover-bg: #ffffff;
